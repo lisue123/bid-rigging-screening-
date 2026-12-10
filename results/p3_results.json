@@ -1,0 +1,35 @@
+{
+  "p3_supervised": {
+    "struct": {
+      "auc": "0.991±0.001",
+      "ap": "0.890±0.006"
+    },
+    "struct_graph": {
+      "auc": "0.994±0.001",
+      "ap": "0.900±0.007"
+    },
+    "struct_graph_tfidf": {
+      "auc": "0.987±0.000",
+      "ap": "0.902±0.000"
+    }
+  },
+  "M2_strong_labels": {
+    "n_named_oc_extracted": 41,
+    "n_matched_in_data": 0,
+    "matched_sample": []
+  },
+  "M3_unsupervised": {
+    "isoforest_topk": {
+      "p@50": 0.92,
+      "p@100": 0.91,
+      "p@500": 0.89
+    },
+    "base_rate": 0.0414,
+    "auc": 0.9940040055743514
+  },
+  "M4_federated": {
+    "fedavg_auc": 0.9893856105972805,
+    "centralized_auc": 0.9873841899521195,
+    "n_shards": 9
+  }
+}

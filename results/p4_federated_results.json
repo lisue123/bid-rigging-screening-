@@ -1,0 +1,107 @@
+{
+  "centralized": {
+    "auc": 0.9943,
+    "ap": 0.8413
+  },
+  "A_shard_count": {
+    "random_K2": {
+      "auc": 0.9945,
+      "ap": 0.8424
+    },
+    "random_K5": {
+      "auc": 0.9946,
+      "ap": 0.8419
+    },
+    "random_K9": {
+      "auc": 0.9946,
+      "ap": 0.8395
+    },
+    "bybuyer_K9": {
+      "auc": 0.9943,
+      "ap": 0.8428
+    },
+    "random_K20": {
+      "auc": 0.9944,
+      "ap": 0.8339
+    },
+    "random_K50": {
+      "auc": 0.9941,
+      "ap": 0.8288
+    },
+    "random_K100": {
+      "auc": 0.9939,
+      "ap": 0.8252
+    }
+  },
+  "B_noniid": {
+    "dirichlet_a0.1": {
+      "auc": 0.9942,
+      "ap": 0.8401,
+      "n_shards": 6,
+      "min_shard": 55
+    },
+    "dirichlet_a0.5": {
+      "auc": 0.9945,
+      "ap": 0.8392,
+      "n_shards": 9,
+      "min_shard": 161
+    },
+    "dirichlet_a1.0": {
+      "auc": 0.9945,
+      "ap": 0.838,
+      "n_shards": 9,
+      "min_shard": 332
+    },
+    "bybuyer_K9": {
+      "auc": 0.9943,
+      "ap": 0.8428,
+      "n_shards": 9,
+      "min_shard": 125
+    }
+  },
+  "D_per_agency": {
+    "auc_ap": {
+      "auc": 0.989,
+      "ap": 0.6866
+    },
+    "n_shards": 943,
+    "n_shards_both_classes": 292,
+    "covered": 31693,
+    "split": 31693,
+    "min_shard": 5
+  },
+  "C_multiround": {
+    "T1_E1": {
+      "auc": 0.9919,
+      "ap": 0.7913
+    },
+    "T1_E5": {
+      "auc": 0.9921,
+      "ap": 0.7921
+    },
+    "T5_E1": {
+      "auc": 0.9924,
+      "ap": 0.8031
+    },
+    "T5_E5": {
+      "auc": 0.9927,
+      "ap": 0.8065
+    },
+    "T20_E1": {
+      "auc": 0.9928,
+      "ap": 0.8108
+    },
+    "T20_E5": {
+      "auc": 0.9934,
+      "ap": 0.818
+    },
+    "T50_E1": {
+      "auc": 0.9931,
+      "ap": 0.8146
+    },
+    "T50_E5": {
+      "auc": 0.9937,
+      "ap": 0.8227
+    }
+  }
+}

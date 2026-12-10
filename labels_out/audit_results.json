@@ -1,0 +1,18 @@
+{
+  "M2": {
+    "n_sampled": 100,
+    "matched_80": {
+      "confirmed_legal_exact": 71,
+      "confirmed_commercial_exact": 9
+    },
+    "needs_review_20": {
+      "not_found": 17,
+      "partial_token_found": 3
+    }
+  },
+  "M3": {
+    "n_candidates": 48,
+    "n_strict": 41,
+    "n_loose_extra": 7
+  }
+}

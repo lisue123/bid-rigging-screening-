@@ -1,0 +1,20 @@
+{
+  "thresholds": {
+    "max_pair_q90": 150.0,
+    "mean_pair_q90": 31.86545454545452,
+    "n_bidders_q10": 3.0
+  },
+  "flag_test_prevalence": {
+    "F1_max_pair>=q90": 0.1689,
+    "F2_mean_pair>=q90": 0.1473,
+    "F3_winrate>=0.5&part>=5": 0.0132,
+    "F4_n_bidders<=q10": 0.2825
+  },
+  "auc": 0.9384,
+  "ap": 0.2852,
+  "p50": 0.04,
+  "p100": 0.03,
+  "p500": 0.052,
+  "n_flagged_ge1": 6325,
+  "n_flagged_ge2": 1850
+}

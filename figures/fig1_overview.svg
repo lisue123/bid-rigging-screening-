@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="538pt" height="340pt" viewBox="0 0 538 340">
+  <defs>
+    <marker id="arrDark" markerWidth="5.5" markerHeight="5.5" refX="4.4" refY="2.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L5,2.4 L0,4.8 Z" fill="#1A1A1A"/>
+    </marker>
+    <marker id="arrGrey" markerWidth="5.5" markerHeight="5.5" refX="4.4" refY="2.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L5,2.4 L0,4.8 Z" fill="#8C8C8C"/>
+    </marker>
+    <marker id="arrRose" markerWidth="5.5" markerHeight="5.5" refX="4.4" refY="2.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L5,2.4 L0,4.8 Z" fill="#B25B6B"/>
+    </marker>
+  </defs>
+
+  <style>
+    text { font-family: Helvetica, Arial, sans-serif; fill: #1A1A1A; }
+    .hdr { font-weight: bold; }
+    .ttl { font-weight: bold; }
+    .num { font-weight: bold; }
+    .box { fill: #E8F0F8; stroke: #3B6EA5; stroke-width: 1.0; }
+    .box-green { fill: #FFFFFF; stroke: #2F8358; stroke-width: 1.0; }
+    .box-orange { fill: #FBEFE3; stroke: #C87830; stroke-width: 1.0; }
+    .box-grey { fill: #F5F5F5; stroke: #8C8C8C; stroke-width: 1.1; }
+    .box-rose { fill: #F9ECF0; stroke: #B25B6B; stroke-width: 1.1; }
+    .box-ext { fill: #FFFFFF; stroke: #8C8C8C; stroke-width: 1.0; }
+    .flow { stroke: #1A1A1A; stroke-width: 1.3; fill: none; }
+    .dashed { stroke: #8C8C8C; stroke-width: 1.1; fill: none; stroke-dasharray: 5 3; }
+    .dotted { stroke: #B25B6B; stroke-width: 1.1; fill: none; stroke-dasharray: 1.6 2.6; }
+    .step { fill: #FFFFFF; stroke: #444444; stroke-width: 0.8; }
+  </style>
+
+  <!-- ============ upper container: screening pipeline ============ -->
+  <g id="c:pipeline">
+    <rect x="11" y="6" width="516" height="240" rx="5" fill="#F0F7F3" stroke="#2F8358" stroke-width="1.4"/>
+    <text class="hdr" font-size="7pt" x="269" y="21" text-anchor="middle" fill="#1F6640">Leakage-safe open-data screening pipeline (Setting B)</text>
+  </g>
+
+  <g id="n:input">
+    <rect class="box-ext" x="17" y="28" width="504" height="19" rx="3"/>
+    <text class="ttl" font-size="6.5pt" x="269" y="40" text-anchor="middle">ChileCompra OCDS snapshot 2025 (open, CC0) &#183; 45,276 tenders &#183; 2,446 agencies</text>
+  </g>
+
+  <g id="e:input-channels">
+    <line class="flow" x1="93" y1="47" x2="93" y2="59" marker-end="url(#arrDark)"/>
+    <line class="flow" x1="269" y1="47" x2="269" y2="59" marker-end="url(#arrDark)"/>
+    <line class="flow" x1="445" y1="47" x2="445" y2="59" marker-end="url(#arrDark)"/>
+    <circle class="step" cx="263" cy="53" r="5.5"/>
+    <text class="num" font-size="6pt" x="263" y="55.2" text-anchor="middle">1</text>
+  </g>
+
+  <g id="n:behavioural">
+    <rect class="box" x="17" y="62" width="152" height="36" rx="3"/>
+    <text class="ttl" font-size="6.5pt" x="93" y="73" text-anchor="middle">Behavioural features (7)</text>
+    <text font-size="6pt" x="93" y="82.5" text-anchor="middle">participation &#183; win rate &#183; co-occurrence</text>
+    <text font-size="6pt" x="93" y="92" text-anchor="middle">agency volume (time-shifted)</text>
+  </g>
+  <g id="n:graph">
+    <rect class="box" x="187" y="62" width="152" height="36" rx="3"/>
+    <text class="ttl" font-size="6.5pt" x="263" y="73" text-anchor="middle">Co-occurrence graph (train only)</text>
+    <text font-size="6pt" x="263" y="82.5" text-anchor="middle">28,881 nodes &#183; 550,582 pairs</text>
+    <text font-size="6pt" x="263" y="92" text-anchor="middle">SVD-32 &#8594; 3 project features</text>
+  </g>
+  <g id="n:category">
+    <rect class="box" x="357" y="62" width="152" height="36" rx="3"/>
+    <text class="ttl" font-size="6.5pt" x="433" y="73" text-anchor="middle">Tender-side category signal</text>
+    <text font-size="6pt" x="433" y="84" text-anchor="middle">TF-IDF centroid similarity &#8594; 1 feature</text>
+  </g>
+
+  <g id="e:channels-protocol">
+    <line class="flow" x1="93" y1="98" x2="138" y2="113" marker-end="url(#arrDark)"/>
+    <line class="flow" x1="269" y1="98" x2="269" y2="113" marker-end="url(#arrDark)"/>
+    <line class="flow" x1="445" y1="98" x2="400" y2="113" marker-end="url(#arrDark)"/>
+    <circle class="step" cx="263" cy="106" r="5.5"/>
+    <text class="num" font-size="6pt" x="263" y="108.2" text-anchor="middle">2</text>
+  </g>
+
+  <g id="n:protocol">
+    <rect class="box-green" x="85" y="116" width="368" height="30" rx="3"/>
+    <text class="ttl" font-size="6.5pt" x="269" y="127" text-anchor="middle">Leakage-safe evaluation protocol (Setting B)</text>
+    <text font-size="6pt" x="269" y="138" text-anchor="middle">temporal split by first publication &#183; train-only statistics &#183; 5 fixed seeds</text>
+  </g>
+
+  <g id="e:protocol-scoring">
+    <line class="flow" x1="269" y1="146" x2="269" y2="157" marker-end="url(#arrDark)"/>
+    <circle class="step" cx="263" cy="151.5" r="5.5"/>
+    <text class="num" font-size="6pt" x="263" y="153.7" text-anchor="middle">3</text>
+  </g>
+
+  <g id="n:scoring">
+    <rect class="box-green" x="85" y="160" width="368" height="30" rx="3"/>
+    <text class="ttl" font-size="6.5pt" x="269" y="171" text-anchor="middle">Scoring models: GBT (primary) &#183; LR (sparse)</text>
+    <text font-size="6pt" x="269" y="182" text-anchor="middle">&#8594; tender risk score &#183; p@500 = 0.89 (&#8776;21&#215; base-rate lift)</text>
+  </g>
+
+  <g id="e:scoring-queue">
+    <line class="flow" x1="269" y1="190" x2="269" y2="201" marker-end="url(#arrDark)"/>
+    <circle class="step" cx="263" cy="195.5" r="5.5"/>
+    <text class="num" font-size="6pt" x="263" y="197.7" text-anchor="middle">4</text>
+  </g>
+
+  <g id="n:queue">
+    <rect class="box-orange" x="156" y="204" width="226" height="30" rx="3"/>
+    <text class="ttl" font-size="6.5pt" x="269" y="215" text-anchor="middle">Prioritized review queue</text>
+    <text font-size="6pt" x="269" y="226" text-anchor="middle">p@50 = 0.98 &#183; p@100 = 0.98</text>
+  </g>
+
+  <!-- ============ lower row: label pipeline + federation ============ -->
+  <g id="c:labels">
+    <rect class="box-grey" x="11" y="258" width="251" height="76" rx="4"/>
+    <text class="ttl" font-size="6.5pt" x="136" y="274" text-anchor="middle">Label pipeline (open sanction reports)</text>
+    <text font-size="6pt" x="136" y="292" text-anchor="middle">FNE sanction reports &#8594; name normalization (RUT cross-check)</text>
+    <text font-size="6pt" x="136" y="306" text-anchor="middle">&#8594; 2,328 weak-label tenders &#183; 5 cluster firms</text>
+    <text font-size="6pt" x="136" y="320" text-anchor="middle">41 report-named tenders &#8594; 0 in snapshot (retention gap)</text>
+  </g>
+
+  <g id="c:federation">
+    <rect class="box-rose" x="276" y="258" width="251" height="76" rx="4"/>
+    <text class="ttl" font-size="6.5pt" x="401" y="274" text-anchor="middle">Cross-agency federation (one-shot)</text>
+    <text font-size="6pt" x="401" y="292" text-anchor="middle">agency shards D_1 &#8230; D_N &#183; data not leaving &#183; non-IID</text>
+    <text font-size="6pt" x="401" y="306" text-anchor="middle">local exact LR fit &#8594; one-shot &#952;* &#183; &#916;AUC &#8804; 0.0005</text>
+    <text font-size="6pt" x="401" y="320" text-anchor="middle">per-agency K = 943: AUC 0.989, AP 0.687 &#8594; pool</text>
+  </g>
+
+  <!-- ============ weak-label supply (dashed) ============ -->
+  <g id="e:labels-protocol">
+    <polyline class="dashed" points="60,258 60,146 81,146" marker-end="url(#arrGrey)"/>
+    <text font-size="5.5pt" font-style="italic" x="56" y="204" text-anchor="end">weak labels</text>
+  </g>
+
+  <!-- ============ model replication (dotted) ============ -->
+  <g id="e:replicate">
+    <line class="dotted" x1="440" y1="258" x2="440" y2="193" marker-end="url(#arrRose)"/>
+    <text font-size="5.5pt" font-style="italic" x="446" y="226" text-anchor="start">model replicated,</text>
+    <text font-size="5.5pt" font-style="italic" x="446" y="234" text-anchor="start">data not leaving</text>
+  </g>
+</svg>

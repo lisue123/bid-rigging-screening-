@@ -1,0 +1,242 @@
+{
+  "baseline": {
+    "auc": 0.9934,
+    "ap": 0.8892
+  },
+  "E1_leave_one_cluster_out": {
+    "CARIBEAN": {
+      "n_test_tenders": 557,
+      "auc_full": 0.8145,
+      "ap_full": 0.1156,
+      "hit_at_500": 0.1095,
+      "mean_score_percentile": 0.8001
+    },
+    "HOSPIFARMA": {
+      "n_test_tenders": 6,
+      "auc_full": 0.9917,
+      "ap_full": 0.8927,
+      "hit_at_500": 0.6667,
+      "mean_score_percentile": 0.9628
+    },
+    "FLEX PHARMA": {
+      "n_test_tenders": 19,
+      "auc_full": 0.9937,
+      "ap_full": 0.9081,
+      "hit_at_500": 0.8421,
+      "mean_score_percentile": 0.9798
+    },
+    "ACONFAR": {
+      "n_test_tenders": 0,
+      "auc_full": 0.9932,
+      "ap_full": 0.9016,
+      "hit_at_500": null,
+      "mean_score_percentile": null
+    },
+    "PUBLICTRAIL": {
+      "n_test_tenders": 0,
+      "auc_full": 0.9948,
+      "ap_full": 0.9082,
+      "hit_at_500": null,
+      "mean_score_percentile": null
+    }
+  },
+  "E2_novelty": {
+    "n_test_pos": 562,
+    "n_novel": 25,
+    "n_familiar": 537,
+    "auc_novel": 0.9779096045197739,
+    "auc_familiar": 0.9935635261506056,
+    "ap_novel": 0.5396781328214764,
+    "ap_familiar": 0.9014973493654808,
+    "hit500_novel": 0.12,
+    "hit500_familiar": 0.8119180633147114
+  },
+  "E3_contamination": {
+    "struct_c0.0050": {
+      "auc": 0.994,
+      "p50": 0.92,
+      "p100": 0.91,
+      "p500": 0.89
+    },
+    "struct_c0.0100": {
+      "auc": 0.994,
+      "p50": 0.92,
+      "p100": 0.91,
+      "p500": 0.89
+    },
+    "struct_c0.0200": {
+      "auc": 0.994,
+      "p50": 0.92,
+      "p100": 0.91,
+      "p500": 0.89
+    },
+    "struct_c0.0514": {
+      "auc": 0.994,
+      "p50": 0.92,
+      "p100": 0.91,
+      "p500": 0.89
+    },
+    "struct_c0.0800": {
+      "auc": 0.994,
+      "p50": 0.92,
+      "p100": 0.91,
+      "p500": 0.89
+    },
+    "struct_c0.1500": {
+      "auc": 0.994,
+      "p50": 0.92,
+      "p100": 0.91,
+      "p500": 0.89
+    },
+    "struct_c0.3000": {
+      "auc": 0.994,
+      "p50": 0.92,
+      "p100": 0.91,
+      "p500": 0.89
+    },
+    "struct_graph_c0.0050": {
+      "auc": 0.9933,
+      "p50": 0.92,
+      "p100": 0.95,
+      "p500": 0.882
+    },
+    "struct_graph_c0.0100": {
+      "auc": 0.9933,
+      "p50": 0.92,
+      "p100": 0.95,
+      "p500": 0.882
+    },
+    "struct_graph_c0.0200": {
+      "auc": 0.9933,
+      "p50": 0.92,
+      "p100": 0.95,
+      "p500": 0.882
+    },
+    "struct_graph_c0.0514": {
+      "auc": 0.9933,
+      "p50": 0.92,
+      "p100": 0.95,
+      "p500": 0.882
+    },
+    "struct_graph_c0.0800": {
+      "auc": 0.9933,
+      "p50": 0.92,
+      "p100": 0.95,
+      "p500": 0.882
+    },
+    "struct_graph_c0.1500": {
+      "auc": 0.9933,
+      "p50": 0.92,
+      "p100": 0.95,
+      "p500": 0.882
+    },
+    "struct_graph_c0.3000": {
+      "auc": 0.9933,
+      "p50": 0.92,
+      "p100": 0.95,
+      "p500": 0.882
+    }
+  },
+  "E4_category_ablation": {
+    "struct": {
+      "auc": 0.9811,
+      "ap": 0.8924
+    },
+    "struct_sem": {
+      "auc": 0.9874,
+      "ap": 0.9053
+    },
+    "struct_cat": {
+      "auc": 0.9869,
+      "ap": 0.9049
+    },
+    "struct_cat_sem": {
+      "auc": 0.9895,
+      "ap": 0.9044
+    }
+  },
+  "E5_bootstrap_ap_gain": {
+    "struct_vs_struct_graph": {
+      "point": 0.0112,
+      "ci95": [
+        0.0035,
+        0.0188
+      ],
+      "p_one_sided": 0.003
+    },
+    "struct_vs_struct_graph_sem": {
+      "point": -0.0044,
+      "ci95": [
+        -0.0159,
+        0.0078
+      ],
+      "p_one_sided": 0.733
+    },
+    "n_boot": 1000,
+    "seeds": [
+      42,
+      1,
+      7,
+      13,
+      2026
+    ]
+  },
+  "E6_test_by_month": {
+    "2025-06": {
+      "n": 3257,
+      "pos": 126,
+      "auc": 0.9948,
+      "ap": 0.8891
+    },
+    "2025-07": {
+      "n": 3603,
+      "pos": 145,
+      "auc": 0.9965,
+      "ap": 0.9195
+    },
+    "2025-08": {
+      "n": 2183,
+      "pos": 94,
+      "auc": 0.985,
+      "ap": 0.8286
+    },
+    "2025-09": {
+      "n": 114,
+      "pos": 2,
+      "auc": 1.0,
+      "ap": 1.0
+    },
+    "2025-10": {
+      "n": 1701,
+      "pos": 102,
+      "auc": 0.9945,
+      "ap": 0.9273
+    },
+    "2025-11": {
+      "n": 1768,
+      "pos": 61,
+      "auc": 0.9937,
+      "ap": 0.8915
+    },
+    "2025-12": {
+      "n": 957,
+      "pos": 32,
+      "auc": 0.9941,
+      "ap": 0.8941
+    }
+  },
+  "E7_bybuyer_shard_sizes": {
+    "sizes": [
+      209,
+      178,
+      163,
+      157,
+      139,
+      128,
+      127,
+      125,
+      30467
+    ],
+    "min_shard": 125
+  }
+}
