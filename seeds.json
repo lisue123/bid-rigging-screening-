@@ -1,0 +1,14 @@
+{
+  "description": "Random seeds and deterministic settings used for every number reported in the manuscript.",
+  "temporal_split": {"rule": "first-70%-by tender_period_end / last-30% test", "seed": null},
+  "gbdt_seeds": [42, 1, 7, 13, 2026],
+  "gbdt_ensemble": "5-seed mean of predicted probabilities (Table 1 p@k, bootstrap comparisons)",
+  "svd_initial_vector": {"setting": "v0 = np.random.default_rng(0).standard_normal(V) passed to scipy.sparse.linalg.svds", "k": 32},
+  "tfidf": {"max_features": 50000, "ngram_range": [1, 2], "min_df": 5, "sublinear_tf": true},
+  "isolation_forest": {"n_estimators": 300, "random_state": 42, "contamination_grid": [0.005, 0.01, 0.02, 0.0414, 0.08, 0.15, 0.3]},
+  "bootstrap": {"n_boot": 1000, "rng_seed": 0, "scheme": "paired resampling of the test segment"},
+  "audit_sampling": {"seed": 42, "stratification": "80 matched + 20 needs_review from labels_update.csv"},
+  "gnn_baseline": {"torch_manual_seeds": [0, 1, 2, 3, 4], "layers": 2, "hidden": 64, "dropout": 0.3, "optimizer": "Adam lr=0.01 weight_decay=5e-4", "epochs": 200, "evaluation": "final epoch (no test-based epoch selection)"},
+  "redflag_baseline": {"thresholds": "training-segment quantiles (max_pair q90, mean_pair q90, n_bidders q10) + fixed rule (mean_winrate >= 0.5 & mean_part >= 5); deterministic, no randomness"},
+  "label_audit_regex": "strict pattern in code/audit_labels.py and code/p3_main.py (M2 section); loose pattern for cross-check only"
+}
