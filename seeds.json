@@ -8,7 +8,10 @@
   "isolation_forest": {"n_estimators": 300, "random_state": 42, "contamination_grid": [0.005, 0.01, 0.02, 0.0414, 0.08, 0.15, 0.3]},
   "bootstrap": {"n_boot": 1000, "rng_seed": 0, "scheme": "paired resampling of the test segment"},
   "audit_sampling": {"seed": 42, "stratification": "80 matched + 20 needs_review from labels_update.csv"},
-  "gnn_baseline": {"torch_manual_seeds": [0, 1, 2, 3, 4], "layers": 2, "hidden": 64, "dropout": 0.3, "optimizer": "Adam lr=0.01 weight_decay=5e-4", "epochs": 200, "evaluation": "final epoch (no test-based epoch selection)"},
+  "gnn_baseline": {"torch_manual_seeds": [0, 1, 2, 3, 4], "layers": 2, "hidden": 64, "dropout": 0.3, "optimizer": "Adam lr=0.01 weight_decay=5e-4", "epochs": 200, "evaluation": "final epoch (no test-based epoch selection)", "graph": "training-period tenders and their co-bidder firms only; test tenders enter as isolated nodes (self-loop)"},
+  "federated_p4": {"random_iid_rng_seed": 42, "dirichlet_rng_seed": 7, "dirichlet_alpha": [0.1, 0.5, 1.0], "dirichlet_row_filter": "shards with <=10 rows dropped before fitting", "bybuyer": "8 largest training-segment buyers + pooled rest", "per_agency": "agencies with >=5 training tenders + pooled rest; single-class shards skipped", "multiround": "lr=0.5, L2=1e-4, rounds T in {1,5,20,50}, local epochs E in {1,5}"},
+  "logistic_regression": {"C": 1.0, "solver": "liblinear", "max_iter": 2000, "random_state": 42},
+  "novelty_stratification_E2": "max pairwise co-occurrence count over tenders closing strictly before the tender; raw bidder names, no case folding",
   "redflag_baseline": {"thresholds": "training-segment quantiles (max_pair q90, mean_pair q90, n_bidders q10) + fixed rule (mean_winrate >= 0.5 & mean_part >= 5); deterministic, no randomness"},
   "label_audit_regex": "strict pattern in code/audit_labels.py and code/p3_main.py (M2 section); loose pattern for cross-check only"
 }

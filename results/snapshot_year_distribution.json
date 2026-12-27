@@ -1,0 +1,17 @@
+{
+  "n_tenders": 45276,
+  "procurement_code_year_field": "last two digits of the ChileCompra OCID (e.g. LE25 -> 2025)",
+  "procurement_code_year_counts": {
+    "2021": 43,
+    "2022": 1590,
+    "2023": 3080,
+    "2024": 9078,
+    "2025": 31485
+  },
+  "tender_period_start_year_counts": {
+    "2022": 1577,
+    "2023": 3090,
+    "2024": 9022,
+    "2025": 31587
+  }
+}

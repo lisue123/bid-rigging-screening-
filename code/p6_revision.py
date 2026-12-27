@@ -102,10 +102,18 @@ def main():
     n = len(procs); split = int(n * 0.7)
 
     part_hist, win_hist, buyer_hist, pair_hist = (defaultdict(int) for _ in range(4))
-    rows, texts, labels, months = [], [], [], []
+    rows, texts, labels, months, expo_list = [], [], [], [], []
     for p in procs:
         names = bids_by_proc.get(p["ocid"], [])
         nb = len(names) or max(int(p["n_bidders"]), 1)
+        # E2 先验共现暴露度: 仅用严格早于当前招标的历史 (同一名字口径, 不做大写归一)
+        expo_max = 0
+        for i in range(len(names)):
+            for j in range(i + 1, len(names)):
+                c = pair_hist[tuple(sorted((names[i], names[j])))]
+                if c > expo_max:
+                    expo_max = c
+        expo_list.append(expo_max)
         parts = [part_hist[x] for x in names] or [0]
         wr = [(win_hist[x] / part_hist[x]) if part_hist[x] else 0.0 for x in names]
         max_pair = sum_pair = npair = 0
@@ -145,15 +153,9 @@ def main():
     sc = StandardScaler(); X_num[:split] = sc.fit_transform(X_num[:split])
     X_num[split:] = sc.transform(X_num[split:])
 
-    # 训练段先验共现暴露度 (用于 E2 新颖度分层)
-    prior_pair_exposure = []
-    for p in procs:
-        names = [x.upper() for x in bids_by_proc.get(p["ocid"], [])]
-        best = 0
-        for i in range(len(names)):
-            for j in range(i + 1, len(names)):
-                best = max(best, pair_hist[tuple(sorted((names[i], names[j])))])
-        prior_pair_exposure.append(best)
+    # 训练段先验共现暴露度 (用于 E2 新颖度分层): 在单遍循环中, 严格先于当前招标的历史
+    prior_pair_exposure = expo_list
+    assert len(prior_pair_exposure) == n
 
     # ---------- 基准特征 (同 P3 Setting B: 结构+图+语义, GBT fixed-v0) ----------
     G = build_graph(procs, bids_by_proc, range(split))
@@ -216,19 +218,22 @@ def main():
     expo = np.array(prior_pair_exposure)
     nov = expo[split:] == 0
     fam = ~nov
+    n_nov_pos = int((yte == 1)[nov].sum())
     R["E2_novelty"] = dict(
+        definition="max historical pair co-occurrence count over strictly earlier tenders; 0 = novel",
+        n_test=int(len(yte)), n_test_novel=int(nov.sum()), n_test_familiar=int(fam.sum()),
         n_test_pos=int(yte.sum()),
-        n_novel=int((yte == 1)[nov].sum()), n_familiar=int((yte == 1)[fam].sum()),
-        auc_novel=float(roc_auc_score(yte[nov], pr0[nov])) if (yte[nov]).sum() > 0 and
+        n_novel=n_nov_pos, n_familiar=int((yte == 1)[fam].sum()),
+        n_train_novel=int((expo[:split] == 0).sum()),
+        auc_novel=float(roc_auc_score(yte[nov], pr0[nov])) if n_nov_pos > 0 and
             len(set(yte[nov])) > 1 else None,
         auc_familiar=float(roc_auc_score(yte[fam], pr0[fam])) if (yte[fam]).sum() > 0 and
             len(set(yte[fam])) > 1 else None,
-        ap_novel=float(average_precision_score(yte[nov], pr0[nov])) if (yte[nov]).sum() > 0 and
-            (yte[nov]).sum() < len(yte[nov]) else None,
+        ap_novel=float(average_precision_score(yte[nov], pr0[nov])) if n_nov_pos > 0 else None,
         ap_familiar=float(average_precision_score(yte[fam], pr0[fam])) if (yte[fam]).sum() > 0 and
             (yte[fam]).sum() < len(yte[fam]) else None,
         hit500_novel=float(np.isin(np.where(nov & (yte == 1))[0], np.argsort(-pr0)[:500]).mean())
-            if (nov & (yte == 1)).any() else None,
+            if n_nov_pos > 0 else None,
         hit500_familiar=float(np.isin(np.where(fam & (yte == 1))[0], np.argsort(-pr0)[:500]).mean())
             if (fam & (yte == 1)).any() else None)
     print("E2:", R["E2_novelty"])
@@ -267,7 +272,28 @@ def main():
         struct_cat_sem=lr_eval(np.hstack([X_num[:split], cat_tr, sem[:split]]),
                                np.hstack([X_num[split:], cat_te, sem[split:]])))
     R["E4_category_ablation"] = E4
-    print("E4:", E4)
+    print("E4 (LR):", E4)
+    # 同四组特征的 5 种子 GBT 集成, 供 Table 中 "five-seed GBT ablation" 行使用
+    seeds_e4 = [42, 1, 7, 13, 2026]
+    def gbt_eval(Xa, Xb):
+        p = np.zeros(len(yte))
+        for sd in seeds_e4:
+            m = HistGradientBoostingClassifier(random_state=sd, max_iter=300)
+            m.fit(Xa, ytr)
+            p += m.predict_proba(Xb)[:, 1]
+        p /= len(seeds_e4)
+        return dict(auc=round(float(roc_auc_score(yte, p)), 4),
+                    ap=round(float(average_precision_score(yte, p)), 4))
+    E4g = dict(
+        struct=gbt_eval(X_num[:split], X_num[split:]),
+        struct_sem=gbt_eval(np.hstack([X_num[:split], sem[:split]]),
+                            np.hstack([X_num[split:], sem[split:]])),
+        struct_cat=gbt_eval(np.hstack([X_num[:split], cat_tr]),
+                            np.hstack([X_num[split:], cat_te])),
+        struct_cat_sem=gbt_eval(np.hstack([X_num[:split], cat_tr, sem[:split]]),
+                                np.hstack([X_num[split:], cat_te, sem[split:]])))
+    R["E4_category_ablation_gbt_5seed"] = E4g
+    print("E4 (GBT 5-seed):", E4g)
 
     # ---------- E5 bootstrap 显著性 (5-seed ensemble 配对比较) ----------
     seeds = [42, 1, 7, 13, 2026]
@@ -281,6 +307,7 @@ def main():
     p_struct = seed_ensemble(X_num[:split], X_num[split:])
     p_graph = seed_ensemble(np.hstack([X_num[:split], G_all[:split]]),
                             np.hstack([X_num[split:], G_all[split:]]))
+    p_full_ens = seed_ensemble(Xtr0, Xte0)
     B = 1000
     rng = np.random.default_rng(0)
 
@@ -298,7 +325,17 @@ def main():
                     p_one_sided=round(float((d <= 0).mean()), 4))
     R["E5_bootstrap_ap_gain"] = dict(
         struct_vs_struct_graph=boot(p_graph, p_struct),
-        struct_vs_struct_graph_sem=boot(pr0, p_struct), n_boot=B, seeds=seeds)
+        struct_vs_struct_graph_sem=boot(p_full_ens, p_struct),
+        struct_graph_vs_struct_graph_sem=boot(p_full_ens, p_graph),
+        ensemble_ap=dict(struct=round(float(average_precision_score(yte, p_struct)), 4),
+                         struct_graph=round(float(average_precision_score(yte, p_graph)), 4),
+                         struct_graph_sem=round(float(average_precision_score(yte, p_full_ens)), 4)),
+        ensemble_auc=dict(struct=round(float(roc_auc_score(yte, p_struct)), 4),
+                          struct_graph=round(float(roc_auc_score(yte, p_graph)), 4),
+                          struct_graph_sem=round(float(roc_auc_score(yte, p_full_ens)), 4)),
+        single_seed42=dict(auc=round(base_auc, 4), ap=round(base_ap, 4)),
+        n_boot=B, seeds=seeds,
+        note="all comparisons use 5-seed probability ensembles of the same GBT configuration")
     print("E5:", R["E5_bootstrap_ap_gain"])
 
     # ---------- E6 测试段按月稳健性 ----------

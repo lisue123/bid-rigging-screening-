@@ -1,0 +1,429 @@
+{
+  "bybuyer_top8_rest": {
+    "general": {
+      "n": 13583,
+      "n_pos": 562,
+      "auc": 0.9828,
+      "ap": 0.9017
+    },
+    "shards": {
+      "buyer_1": {
+        "n": 1,
+        "n_pos": 1,
+        "auc": null,
+        "ap": null,
+        "global_model_slice": {
+          "n": 1,
+          "n_pos": 1,
+          "auc": null,
+          "ap": null
+        },
+        "local_model_slice": {
+          "n": 1,
+          "n_pos": 1,
+          "auc": null,
+          "ap": null
+        },
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.9928,
+          "ap": 0.8892
+        }
+      },
+      "buyer_2": {
+        "n": 1,
+        "n_pos": 0,
+        "auc": null,
+        "ap": null,
+        "global_model_slice": {
+          "n": 1,
+          "n_pos": 0,
+          "auc": null,
+          "ap": null
+        },
+        "local_model_slice": {
+          "n": 1,
+          "n_pos": 0,
+          "auc": null,
+          "ap": null
+        },
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.9914,
+          "ap": 0.8827
+        }
+      },
+      "buyer_3": {
+        "n": 4,
+        "n_pos": 0,
+        "auc": null,
+        "ap": null,
+        "global_model_slice": {
+          "n": 4,
+          "n_pos": 0,
+          "auc": null,
+          "ap": null
+        },
+        "local_model_slice": {
+          "n": 4,
+          "n_pos": 0,
+          "auc": null,
+          "ap": null
+        },
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.2721,
+          "ap": 0.0292
+        }
+      },
+      "buyer_4": {
+        "n": 7,
+        "n_pos": 1,
+        "auc": 0.8333,
+        "ap": 0.5,
+        "global_model_slice": {
+          "n": 7,
+          "n_pos": 1,
+          "auc": 0.8333,
+          "ap": 0.5
+        },
+        "local_model_slice": {
+          "n": 7,
+          "n_pos": 1,
+          "auc": 1.0,
+          "ap": 1.0
+        },
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.9794,
+          "ap": 0.8059
+        }
+      },
+      "buyer_5": {
+        "n": 5,
+        "n_pos": 0,
+        "auc": null,
+        "ap": null,
+        "global_model_slice": {
+          "n": 5,
+          "n_pos": 0,
+          "auc": null,
+          "ap": null
+        },
+        "local_model_slice": {
+          "n": 5,
+          "n_pos": 0,
+          "auc": null,
+          "ap": null
+        },
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.9541,
+          "ap": 0.7854
+        }
+      },
+      "buyer_6": {
+        "n": 0,
+        "n_pos": 0,
+        "auc": null,
+        "ap": null,
+        "global_model_slice": {
+          "n": 0,
+          "n_pos": 0,
+          "auc": null,
+          "ap": null
+        }
+      },
+      "buyer_7": {
+        "n": 2,
+        "n_pos": 0,
+        "auc": null,
+        "ap": null,
+        "global_model_slice": {
+          "n": 2,
+          "n_pos": 0,
+          "auc": null,
+          "ap": null
+        },
+        "local_model_slice": {
+          "n": 2,
+          "n_pos": 0,
+          "auc": null,
+          "ap": null
+        },
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.9548,
+          "ap": 0.455
+        }
+      },
+      "buyer_8": {
+        "n": 4,
+        "n_pos": 0,
+        "auc": null,
+        "ap": null,
+        "global_model_slice": {
+          "n": 4,
+          "n_pos": 0,
+          "auc": null,
+          "ap": null
+        },
+        "local_model_slice": {
+          "n": 4,
+          "n_pos": 0,
+          "auc": null,
+          "ap": null
+        },
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.4687,
+          "ap": 0.0448
+        }
+      },
+      "rest": {
+        "n": 13559,
+        "n_pos": 560,
+        "auc": 0.9828,
+        "ap": 0.9022,
+        "global_model_slice": {
+          "n": 13559,
+          "n_pos": 560,
+          "auc": 0.9828,
+          "ap": 0.9022
+        },
+        "local_model_slice": {
+          "n": 13559,
+          "n_pos": 560,
+          "auc": 0.9817,
+          "ap": 0.9026
+        },
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.9817,
+          "ap": 0.9021
+        }
+      }
+    }
+  },
+  "balanced_agency_groups_K9": {
+    "general": {
+      "n": 13583,
+      "n_pos": 562,
+      "auc": 0.9759,
+      "ap": 0.8877
+    },
+    "n_ident_test_rows": 3126,
+    "shards": {
+      "group_1": {
+        "n": 367,
+        "n_pos": 20,
+        "auc": 1.0,
+        "ap": 1.0,
+        "n_train": 1947,
+        "n_agencies": 255,
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.977,
+          "ap": 0.8689
+        },
+        "local_model_slice": {
+          "n": 367,
+          "n_pos": 20,
+          "auc": 1.0,
+          "ap": 1.0
+        }
+      },
+      "group_2": {
+        "n": 371,
+        "n_pos": 25,
+        "auc": 0.9164,
+        "ap": 0.8835,
+        "n_train": 1947,
+        "n_agencies": 256,
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.9631,
+          "ap": 0.8897
+        },
+        "local_model_slice": {
+          "n": 371,
+          "n_pos": 25,
+          "auc": 0.8849,
+          "ap": 0.8845
+        }
+      },
+      "group_3": {
+        "n": 304,
+        "n_pos": 10,
+        "auc": 0.9871,
+        "ap": 0.9208,
+        "n_train": 1947,
+        "n_agencies": 256,
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.9748,
+          "ap": 0.8817
+        },
+        "local_model_slice": {
+          "n": 304,
+          "n_pos": 10,
+          "auc": 0.9888,
+          "ap": 0.9233
+        }
+      },
+      "group_4": {
+        "n": 346,
+        "n_pos": 10,
+        "auc": 0.9827,
+        "ap": 0.8677,
+        "n_train": 1947,
+        "n_agencies": 256,
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.9899,
+          "ap": 0.8901
+        },
+        "local_model_slice": {
+          "n": 346,
+          "n_pos": 10,
+          "auc": 0.9131,
+          "ap": 0.8555
+        }
+      },
+      "group_5": {
+        "n": 325,
+        "n_pos": 31,
+        "auc": 0.9902,
+        "ap": 0.9413,
+        "n_train": 1946,
+        "n_agencies": 255,
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.9855,
+          "ap": 0.8871
+        },
+        "local_model_slice": {
+          "n": 325,
+          "n_pos": 31,
+          "auc": 0.9916,
+          "ap": 0.9191
+        }
+      },
+      "group_6": {
+        "n": 335,
+        "n_pos": 21,
+        "auc": 0.9939,
+        "ap": 0.9235,
+        "n_train": 1946,
+        "n_agencies": 255,
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.9624,
+          "ap": 0.8895
+        },
+        "local_model_slice": {
+          "n": 335,
+          "n_pos": 21,
+          "auc": 0.9926,
+          "ap": 0.9258
+        }
+      },
+      "group_7": {
+        "n": 379,
+        "n_pos": 24,
+        "auc": 0.9999,
+        "ap": 0.9983,
+        "n_train": 1946,
+        "n_agencies": 255,
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.9826,
+          "ap": 0.8868
+        },
+        "local_model_slice": {
+          "n": 379,
+          "n_pos": 24,
+          "auc": 1.0,
+          "ap": 1.0
+        }
+      },
+      "group_8": {
+        "n": 361,
+        "n_pos": 15,
+        "auc": 0.9944,
+        "ap": 0.8807,
+        "n_train": 1946,
+        "n_agencies": 255,
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.9714,
+          "ap": 0.8671
+        },
+        "local_model_slice": {
+          "n": 361,
+          "n_pos": 15,
+          "auc": 0.9919,
+          "ap": 0.8603
+        }
+      },
+      "group_9": {
+        "n": 338,
+        "n_pos": 19,
+        "auc": 0.9967,
+        "ap": 0.885,
+        "n_train": 1946,
+        "n_agencies": 256,
+        "local_model_global": {
+          "n": 13583,
+          "n_pos": 562,
+          "auc": 0.9686,
+          "ap": 0.864
+        },
+        "local_model_slice": {
+          "n": 338,
+          "n_pos": 19,
+          "auc": 0.9927,
+          "ap": 0.8788
+        }
+      }
+    }
+  },
+  "summary_bybuyer": {
+    "n_slices_with_both_classes": 2,
+    "min_auc": 0.8333,
+    "median_auc": 0.90805,
+    "max_auc": 0.9828,
+    "min_ap": 0.5,
+    "median_ap": 0.7011000000000001,
+    "max_ap": 0.9022,
+    "var_auc": 0.005587562499999997,
+    "var_ap": 0.040441210000000005
+  },
+  "summary_balanced": {
+    "n_slices_with_both_classes": 9,
+    "min_auc": 0.9164,
+    "median_auc": 0.9939,
+    "max_auc": 1.0,
+    "min_ap": 0.8677,
+    "median_ap": 0.9208,
+    "max_ap": 1.0,
+    "var_auc": 0.0006102943209876544,
+    "var_ap": 0.0021984920987654314
+  }
+}

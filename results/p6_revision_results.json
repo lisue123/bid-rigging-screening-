@@ -41,15 +41,20 @@
     }
   },
   "E2_novelty": {
+    "definition": "max historical pair co-occurrence count over strictly earlier tenders; 0 = novel",
+    "n_test": 13583,
+    "n_test_novel": 1735,
+    "n_test_familiar": 11848,
     "n_test_pos": 562,
-    "n_novel": 25,
-    "n_familiar": 537,
-    "auc_novel": 0.9779096045197739,
-    "auc_familiar": 0.9935635261506056,
-    "ap_novel": 0.5396781328214764,
-    "ap_familiar": 0.9014973493654808,
-    "hit500_novel": 0.12,
-    "hit500_familiar": 0.8119180633147114
+    "n_novel": 1,
+    "n_familiar": 561,
+    "n_train_novel": 6439,
+    "auc_novel": 0.9757785467128027,
+    "auc_familiar": 0.9928055986040445,
+    "ap_novel": 0.023255813953488372,
+    "ap_familiar": 0.8911420904493308,
+    "hit500_novel": 0.0,
+    "hit500_familiar": 0.7825311942959001
   },
   "E3_contamination": {
     "struct_c0.0050": {
@@ -155,6 +160,24 @@
       "ap": 0.9044
     }
   },
+  "E4_category_ablation_gbt_5seed": {
+    "struct": {
+      "auc": 0.9897,
+      "ap": 0.8936
+    },
+    "struct_sem": {
+      "auc": 0.9917,
+      "ap": 0.8924
+    },
+    "struct_cat": {
+      "auc": 0.9935,
+      "ap": 0.8993
+    },
+    "struct_cat_sem": {
+      "auc": 0.9936,
+      "ap": 0.8997
+    }
+  },
   "E5_bootstrap_ap_gain": {
     "struct_vs_struct_graph": {
       "point": 0.0112,
@@ -165,12 +188,34 @@
       "p_one_sided": 0.003
     },
     "struct_vs_struct_graph_sem": {
-      "point": -0.0044,
+      "point": 0.0137,
       "ci95": [
-        -0.0159,
-        0.0078
+        0.0061,
+        0.021
       ],
-      "p_one_sided": 0.733
+      "p_one_sided": 0.0
+    },
+    "struct_graph_vs_struct_graph_sem": {
+      "point": 0.0025,
+      "ci95": [
+        -0.0019,
+        0.0064
+      ],
+      "p_one_sided": 0.126
+    },
+    "ensemble_ap": {
+      "struct": 0.8936,
+      "struct_graph": 0.9049,
+      "struct_graph_sem": 0.9074
+    },
+    "ensemble_auc": {
+      "struct": 0.9897,
+      "struct_graph": 0.9931,
+      "struct_graph_sem": 0.9942
+    },
+    "single_seed42": {
+      "auc": 0.9934,
+      "ap": 0.8892
     },
     "n_boot": 1000,
     "seeds": [
@@ -179,7 +224,8 @@
       7,
       13,
       2026
-    ]
+    ],
+    "note": "all comparisons use 5-seed probability ensembles of the same GBT configuration"
   },
   "E6_test_by_month": {
     "2025-06": {

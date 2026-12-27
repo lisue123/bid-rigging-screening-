@@ -1,0 +1,63 @@
+{
+  "statistics": {
+    "records": 37689,
+    "bids": 216276,
+    "n_ge2": 30554,
+    "n_ge3": 25147,
+    "pos_print_ge3": 66,
+    "pos_pharma_ge3": 205,
+    "pos_union_ge3": 271,
+    "pos_union_all": 324,
+    "case_named": 0,
+    "no_tenderer": 1495
+  },
+  "firm_tenders": {
+    "Medifarma": 31,
+    "OQPharma": 63,
+    "Americanos": 17,
+    "Cimagraf": 30,
+    "QuadGraphics": 37,
+    "BBraun": 120,
+    "Amauta-ElComercio": 29,
+    "ACFarma": 61,
+    "IQFarma": 21,
+    "TevaPeru": 15,
+    "Pharmagen": 47,
+    "Sagitario": 6,
+    "Navarrete": 12,
+    "Metrocolor": 2,
+    "LUSA": 5,
+    "Lansier": 8,
+    "Pereda": 4
+  },
+  "bidder_alias_hits": {
+    "pharma:Medifarma": 31,
+    "pharma:OQPharma": 63,
+    "pharma:Americanos": 17,
+    "print:QuadGraphics": 37,
+    "print:Cimagraf": 30,
+    "pharma:BBraun": 120,
+    "print:Amauta-ElComercio": 30,
+    "pharma:ACFarma": 61,
+    "pharma:IQFarma": 21,
+    "pharma:TevaPeru": 15,
+    "pharma:Pharmagen": 47,
+    "pharma:Sagitario": 6,
+    "print:Navarrete": 16,
+    "print:Metrocolor": 4,
+    "pharma:LUSA": 5,
+    "pharma:Lansier": 8,
+    "pharma:Pereda": 4
+  },
+  "case_named_official_numbers": {},
+  "sources": {
+    "ocds": "https://data.open-contracting.org/en/publication/135",
+    "print_resolution": "Res. 015-2021/CLC-INDECOPI (2021-05-05), Expte. 002-2019/CLC",
+    "pharma_resolution": "Res. 213-2025/CLC-INDECOPI (2025-11-21), Expte. 004-2024/CLC"
+  },
+  "caveats": [
+    "Labels are firm-name matches to sanctioned firms, not tender-level adjudicated collusion findings.",
+    "Res. 213-2025/CLC is a first-instance administrative sanction as of 2026-12; appeal status not verified.",
+    "Res. 015-2021/CLC sanction covers printing cartel 2009-2016; final text lists sanctions on Amauta-El Comercio, Metrocolor, Navarrete, Quad Graphics and Cimagraf."
+  ]
+}

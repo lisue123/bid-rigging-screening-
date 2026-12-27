@@ -1,0 +1,80 @@
+{
+  "name": "label_time_aware_2022_to_2023_no_publictrail",
+  "n_train": 49689,
+  "n_test": 80517,
+  "pos_train": 2518,
+  "pos_test": 3525,
+  "base_rate_test": 0.0438,
+  "models": {
+    "struct": {
+      "auc": 0.9802,
+      "ap": 0.7452,
+      "p50": 0.98,
+      "p100": 0.94,
+      "p500": 0.898
+    },
+    "struct_graph": {
+      "auc": 0.9872,
+      "ap": 0.7906,
+      "p50": 0.96,
+      "p100": 0.95,
+      "p500": 0.912
+    },
+    "struct_graph_sem": {
+      "auc": 0.9879,
+      "ap": 0.8058,
+      "p50": 1.0,
+      "p100": 0.97,
+      "p500": 0.936
+    },
+    "lr_fusion": {
+      "auc": 0.9673,
+      "ap": 0.8182,
+      "p50": 0.94,
+      "p100": 0.97,
+      "p500": 0.964
+    }
+  },
+  "boot": {
+    "struct_graph_vs_struct": {
+      "delta_ap": {
+        "point": 0.0454,
+        "ci95": [
+          0.0395,
+          0.0513
+        ],
+        "p_one_sided": 0.0,
+        "p_two_sided": 0.0
+      },
+      "delta_auc": {
+        "point": 0.007,
+        "ci95": [
+          0.0062,
+          0.0077
+        ],
+        "p_one_sided": 0.0,
+        "p_two_sided": 0.0
+      }
+    },
+    "struct_graph_vs_lr_fusion": {
+      "delta_ap": {
+        "point": -0.0276,
+        "ci95": [
+          -0.0413,
+          -0.0145
+        ],
+        "p_one_sided": null,
+        "p_two_sided": 0.0
+      },
+      "delta_auc": {
+        "point": 0.02,
+        "ci95": [
+          0.0164,
+          0.0239
+        ],
+        "p_one_sided": null,
+        "p_two_sided": 0.0
+      }
+    }
+  }
+}

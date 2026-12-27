@@ -61,9 +61,9 @@ box(101, 14, 24, 7, "ΔAUC ≤ 0.0005 vs centralized\nmulti-round FedAvg converg
 
 # ============ 底部横条: Label pipeline ============
 box(2, 1, 128, 9.5,
-    "Label pipeline (open sanction reports)\n"
-    "FNE sanction reports (2023–2025)  →  name normalization (legal|commercial split + RUT cross-check)  →  weak labels: 2,328 tenders (5 cluster firms)\n"
-    "41 report-named tender codes (2022–23)  →  0 matched in snapshot: retention-window coverage gap (2023: 3,080 / 2022: 1,590 records)",
+    "Label pipeline (official Observatorio ChileCompra reports)\n"
+    "Observatorio ChileCompra technical reports (2023)  →  name normalization (legal|commercial split, no RUT cross-check)  →  weak labels: 2,328 tenders (5 report-named firms)\n"
+    "41 report-named tender codes (2021–23)  →  0 in 2025 snapshot; 11 recovered in 2022–23 panels (fixed 2025 label vintage)",
     GRAY, "#888888", 8)
 
 # ============ 箭头 ============

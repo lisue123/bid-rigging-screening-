@@ -1,0 +1,728 @@
+{
+  "external_convicted_cartel_only": {
+    "2022_2023": {
+      "n_pos_new_only": 641,
+      "n_eval": 70350,
+      "models": {
+        "struct": {
+          "n": 70350,
+          "n_pos": 641,
+          "prevalence": 0.00911,
+          "auc": 0.7018,
+          "ap": 0.014,
+          "precision@50": 0.0,
+          "recall@50": 0.0,
+          "precision@100": 0.0,
+          "recall@100": 0.0,
+          "precision@500": 0.0,
+          "recall@500": 0.0,
+          "median_percentile": 70.64,
+          "lift@500": 0.0
+        },
+        "struct_graph": {
+          "n": 70350,
+          "n_pos": 641,
+          "prevalence": 0.00911,
+          "auc": 0.7054,
+          "ap": 0.0148,
+          "precision@50": 0.04,
+          "recall@50": 0.0031,
+          "precision@100": 0.03,
+          "recall@100": 0.0047,
+          "precision@500": 0.008,
+          "recall@500": 0.0062,
+          "median_percentile": 72.27,
+          "lift@500": 0.88
+        },
+        "lr_fusion": {
+          "n": 70350,
+          "n_pos": 641,
+          "prevalence": 0.00911,
+          "auc": 0.6708,
+          "ap": 0.0144,
+          "precision@50": 0.02,
+          "recall@50": 0.0016,
+          "precision@100": 0.01,
+          "recall@100": 0.0016,
+          "precision@500": 0.004,
+          "recall@500": 0.0031,
+          "median_percentile": 77.03,
+          "lift@500": 0.44
+        }
+      }
+    },
+    "2023_2024": {
+      "n_pos_new_only": 669,
+      "n_eval": 78387,
+      "models": {
+        "struct": {
+          "n": 78387,
+          "n_pos": 669,
+          "prevalence": 0.00853,
+          "auc": 0.9114,
+          "ap": 0.0786,
+          "precision@50": 0.24,
+          "recall@50": 0.0179,
+          "precision@100": 0.18,
+          "recall@100": 0.0269,
+          "precision@500": 0.146,
+          "recall@500": 0.1091,
+          "median_percentile": 92.31,
+          "lift@500": 17.12
+        },
+        "struct_graph": {
+          "n": 78387,
+          "n_pos": 669,
+          "prevalence": 0.00853,
+          "auc": 0.8572,
+          "ap": 0.0687,
+          "precision@50": 0.26,
+          "recall@50": 0.0194,
+          "precision@100": 0.22,
+          "recall@100": 0.0329,
+          "precision@500": 0.136,
+          "recall@500": 0.1016,
+          "median_percentile": 92.42,
+          "lift@500": 15.94
+        },
+        "lr_fusion": {
+          "n": 78387,
+          "n_pos": 669,
+          "prevalence": 0.00853,
+          "auc": 0.6654,
+          "ap": 0.0435,
+          "precision@50": 0.18,
+          "recall@50": 0.0135,
+          "precision@100": 0.18,
+          "recall@100": 0.0269,
+          "precision@500": 0.112,
+          "recall@500": 0.0837,
+          "median_percentile": 84.23,
+          "lift@500": 13.13
+        }
+      }
+    },
+    "2024_2025": {
+      "n_pos_new_only": 107,
+      "n_eval": 30343,
+      "models": {
+        "struct": {
+          "n": 30343,
+          "n_pos": 107,
+          "prevalence": 0.00353,
+          "auc": 0.9401,
+          "ap": 0.0342,
+          "precision@50": 0.04,
+          "recall@50": 0.0187,
+          "precision@100": 0.02,
+          "recall@100": 0.0187,
+          "precision@500": 0.044,
+          "recall@500": 0.2056,
+          "median_percentile": 94.36,
+          "lift@500": 12.46
+        },
+        "struct_graph": {
+          "n": 30343,
+          "n_pos": 107,
+          "prevalence": 0.00353,
+          "auc": 0.9659,
+          "ap": 0.0629,
+          "precision@50": 0.04,
+          "recall@50": 0.0187,
+          "precision@100": 0.04,
+          "recall@100": 0.0374,
+          "precision@500": 0.07,
+          "recall@500": 0.3271,
+          "median_percentile": 97.76,
+          "lift@500": 19.83
+        },
+        "lr_fusion": {
+          "n": 30343,
+          "n_pos": 107,
+          "prevalence": 0.00353,
+          "auc": 0.8062,
+          "ap": 0.0271,
+          "precision@50": 0.08,
+          "recall@50": 0.0374,
+          "precision@100": 0.06,
+          "recall@100": 0.0561,
+          "precision@500": 0.048,
+          "recall@500": 0.2243,
+          "median_percentile": 92.04,
+          "lift@500": 13.6
+        }
+      }
+    }
+  },
+  "external_label_independence": {
+    "independent_label_source": "TDLC conviction records (BIOSANO, SANDERSON, FRESENIUS KABI; FAASA/PEGASUS SOUTH)",
+    "excluded_group": "publictrail_related (same 1358 report, not independent; retained only as non-independent stress test)",
+    "folds_with_independent_labels": [
+      "2022_2023",
+      "2023_2024",
+      "2024_2025"
+    ]
+  },
+  "federated_effective_shards": {
+    "bybuyer_K9": {
+      "nominal_shards": 9,
+      "n_eff": 1.082,
+      "max_shard_share": 0.9613,
+      "shard_sizes": [
+        209,
+        178,
+        163,
+        157,
+        139,
+        128,
+        127,
+        125,
+        30467
+      ]
+    },
+    "bybuyer_top8_rest": {
+      "nominal_shards": 9,
+      "n_eff": 1.155,
+      "max_shard_share": 0.93,
+      "shard_sizes": [
+        209,
+        178,
+        163,
+        157,
+        139,
+        128,
+        127,
+        125,
+        16292
+      ]
+    },
+    "balanced_agency_groups_K9": {
+      "nominal_shards": 9,
+      "n_eff": 9.0,
+      "max_shard_share": 0.1111,
+      "shard_sizes": [
+        1947,
+        1947,
+        1947,
+        1947,
+        1946,
+        1946,
+        1946,
+        1946,
+        1946
+      ]
+    },
+    "random_K_values": {
+      "random_K2": {
+        "auc": 0.9805,
+        "ap": 0.899,
+        "coverage": {
+          "n_shards_passed": 2,
+          "n_shards_used": 2,
+          "n_shards_skipped_single_class": 0,
+          "rows_used": 31693,
+          "rows_skipped": 0,
+          "pos_used": 1766,
+          "rows_total": 31693,
+          "pos_total": 1766
+        }
+      },
+      "random_K5": {
+        "auc": 0.9808,
+        "ap": 0.8909,
+        "coverage": {
+          "n_shards_passed": 5,
+          "n_shards_used": 5,
+          "n_shards_skipped_single_class": 0,
+          "rows_used": 31693,
+          "rows_skipped": 0,
+          "pos_used": 1766,
+          "rows_total": 31693,
+          "pos_total": 1766
+        }
+      },
+      "random_K9": {
+        "auc": 0.9795,
+        "ap": 0.8921,
+        "coverage": {
+          "n_shards_passed": 9,
+          "n_shards_used": 9,
+          "n_shards_skipped_single_class": 0,
+          "rows_used": 31693,
+          "rows_skipped": 0,
+          "pos_used": 1766,
+          "rows_total": 31693,
+          "pos_total": 1766
+        }
+      },
+      "random_K20": {
+        "auc": 0.9792,
+        "ap": 0.8929,
+        "coverage": {
+          "n_shards_passed": 20,
+          "n_shards_used": 20,
+          "n_shards_skipped_single_class": 0,
+          "rows_used": 31693,
+          "rows_skipped": 0,
+          "pos_used": 1766,
+          "rows_total": 31693,
+          "pos_total": 1766
+        }
+      },
+      "random_K50": {
+        "auc": 0.9793,
+        "ap": 0.8936,
+        "coverage": {
+          "n_shards_passed": 50,
+          "n_shards_used": 50,
+          "n_shards_skipped_single_class": 0,
+          "rows_used": 31693,
+          "rows_skipped": 0,
+          "pos_used": 1766,
+          "rows_total": 31693,
+          "pos_total": 1766
+        }
+      },
+      "random_K100": {
+        "auc": 0.9822,
+        "ap": 0.8923,
+        "coverage": {
+          "n_shards_passed": 100,
+          "n_shards_used": 100,
+          "n_shards_skipped_single_class": 0,
+          "rows_used": 31693,
+          "rows_skipped": 0,
+          "pos_used": 1766,
+          "rows_total": 31693,
+          "pos_total": 1766
+        }
+      }
+    }
+  },
+  "shard_fairness_note": "Per-shard AUC/AP are not computed by p4; they are reported separately in p15_federated_fairness.json. Effective-shard analysis shows real by-buyer partitions are dominated by the rest shard, so aggregate FedAvg results should not be read as evidence of fairness across agencies.",
+  "prevalence_adjusted_main": {
+    "struct": {
+      "ap": 0.8936,
+      "auc": 0.9897,
+      "prior_shift": {
+        "recall50": {
+          "recall_target": 0.5,
+          "test_recall": 0.5,
+          "test_fpr": 0.00123,
+          "test_precision": 0.9461,
+          "precision_at_prior_0.01": 0.8043,
+          "precision_at_prior_0.05": 0.9554,
+          "precision_at_prior_0.5": 0.9975
+        },
+        "recall80": {
+          "recall_target": 0.8,
+          "test_recall": 0.800711743772242,
+          "test_fpr": 0.00522,
+          "test_precision": 0.8687,
+          "precision_at_prior_0.01": 0.6076,
+          "precision_at_prior_0.05": 0.8897,
+          "precision_at_prior_0.5": 0.9935
+        }
+      }
+    },
+    "struct_graph_sem": {
+      "ap": 0.9074,
+      "auc": 0.9942,
+      "prior_shift": {
+        "recall50": {
+          "recall_target": 0.5,
+          "test_recall": 0.5,
+          "test_fpr": 0.001,
+          "test_precision": 0.9558,
+          "precision_at_prior_0.01": 0.8349,
+          "precision_at_prior_0.05": 0.9634,
+          "precision_at_prior_0.5": 0.998
+        },
+        "recall80": {
+          "recall_target": 0.8,
+          "test_recall": 0.800711743772242,
+          "test_fpr": 0.00399,
+          "test_precision": 0.8964,
+          "precision_at_prior_0.01": 0.6695,
+          "precision_at_prior_0.05": 0.9134,
+          "precision_at_prior_0.5": 0.995
+        }
+      }
+    }
+  },
+  "label_time_aware_backtest": {
+    "rule": "Report availability dates: 1344/1362/1365/1358 issued in 2023 (1358 on 2023-06-22); 1404 issued 2024-01-22. The original 2022->2023 fold uses the 2023 Publictrail report (Report 1358) to label both training (2022) and test (2023) tenders. p14 retrains without PUBLICTRAIL in either segment, leaving only labels available from the 2023 report set.",
+    "original_2023_2024_2025": {
+      "2023_2024": {
+        "n_all": 81481,
+        "n_pos_all": 3094,
+        "n_label_time_aware": 81481,
+        "n_pos_label_time_aware": 3094,
+        "n_pos_removed": 0,
+        "models": {
+          "struct": {
+            "full": {
+              "n": 81481,
+              "n_pos": 3094,
+              "prevalence": 0.038,
+              "auc": 0.9774,
+              "ap": 0.7137,
+              "precision@50": 0.92,
+              "recall@50": 0.0149,
+              "lift@50": 24.23,
+              "precision@100": 0.91,
+              "recall@100": 0.0294,
+              "lift@100": 23.96,
+              "precision@500": 0.906,
+              "recall@500": 0.1464,
+              "lift@500": 23.86
+            },
+            "label_time_aware": {
+              "n": 81481,
+              "n_pos": 3094,
+              "prevalence": 0.038,
+              "auc": 0.9774,
+              "ap": 0.7137,
+              "precision@50": 0.92,
+              "recall@50": 0.0149,
+              "lift@50": 24.23,
+              "precision@100": 0.91,
+              "recall@100": 0.0294,
+              "lift@100": 23.96,
+              "precision@500": 0.906,
+              "recall@500": 0.1464,
+              "lift@500": 23.86
+            }
+          },
+          "struct_graph": {
+            "full": {
+              "n": 81481,
+              "n_pos": 3094,
+              "prevalence": 0.038,
+              "auc": 0.9862,
+              "ap": 0.8295,
+              "precision@50": 1.0,
+              "recall@50": 0.0162,
+              "lift@50": 26.34,
+              "precision@100": 0.99,
+              "recall@100": 0.032,
+              "lift@100": 26.07,
+              "precision@500": 0.966,
+              "recall@500": 0.1561,
+              "lift@500": 25.44
+            },
+            "label_time_aware": {
+              "n": 81481,
+              "n_pos": 3094,
+              "prevalence": 0.038,
+              "auc": 0.9862,
+              "ap": 0.8295,
+              "precision@50": 1.0,
+              "recall@50": 0.0162,
+              "lift@50": 26.34,
+              "precision@100": 0.99,
+              "recall@100": 0.032,
+              "lift@100": 26.07,
+              "precision@500": 0.966,
+              "recall@500": 0.1561,
+              "lift@500": 25.44
+            }
+          },
+          "struct_graph_sem": {
+            "full": {
+              "n": 81481,
+              "n_pos": 3094,
+              "prevalence": 0.038,
+              "auc": 0.9864,
+              "ap": 0.8257,
+              "precision@50": 1.0,
+              "recall@50": 0.0162,
+              "lift@50": 26.34,
+              "precision@100": 0.98,
+              "recall@100": 0.0317,
+              "lift@100": 25.81,
+              "precision@500": 0.97,
+              "recall@500": 0.1568,
+              "lift@500": 25.55
+            },
+            "label_time_aware": {
+              "n": 81481,
+              "n_pos": 3094,
+              "prevalence": 0.038,
+              "auc": 0.9864,
+              "ap": 0.8257,
+              "precision@50": 1.0,
+              "recall@50": 0.0162,
+              "lift@50": 26.34,
+              "precision@100": 0.98,
+              "recall@100": 0.0317,
+              "lift@100": 25.81,
+              "precision@500": 0.97,
+              "recall@500": 0.1568,
+              "lift@500": 25.55
+            }
+          },
+          "lr_fusion": {
+            "full": {
+              "n": 81481,
+              "n_pos": 3094,
+              "prevalence": 0.038,
+              "auc": 0.949,
+              "ap": 0.6717,
+              "precision@50": 0.86,
+              "recall@50": 0.0139,
+              "lift@50": 22.65,
+              "precision@100": 0.9,
+              "recall@100": 0.0291,
+              "lift@100": 23.7,
+              "precision@500": 0.91,
+              "recall@500": 0.1471,
+              "lift@500": 23.96
+            },
+            "label_time_aware": {
+              "n": 81481,
+              "n_pos": 3094,
+              "prevalence": 0.038,
+              "auc": 0.949,
+              "ap": 0.6717,
+              "precision@50": 0.86,
+              "recall@50": 0.0139,
+              "lift@50": 22.65,
+              "precision@100": 0.9,
+              "recall@100": 0.0291,
+              "lift@100": 23.7,
+              "precision@500": 0.91,
+              "recall@500": 0.1471,
+              "lift@500": 23.96
+            }
+          }
+        }
+      },
+      "2024_2025": {
+        "n_all": 31738,
+        "n_pos_all": 1395,
+        "n_label_time_aware": 31738,
+        "n_pos_label_time_aware": 1395,
+        "n_pos_removed": 0,
+        "models": {
+          "struct": {
+            "full": {
+              "n": 31738,
+              "n_pos": 1395,
+              "prevalence": 0.044,
+              "auc": 0.9859,
+              "ap": 0.8181,
+              "precision@50": 0.98,
+              "recall@50": 0.0351,
+              "lift@50": 22.3,
+              "precision@100": 0.94,
+              "recall@100": 0.0674,
+              "lift@100": 21.39,
+              "precision@500": 0.874,
+              "recall@500": 0.3133,
+              "lift@500": 19.88
+            },
+            "label_time_aware": {
+              "n": 31738,
+              "n_pos": 1395,
+              "prevalence": 0.044,
+              "auc": 0.9859,
+              "ap": 0.8181,
+              "precision@50": 0.98,
+              "recall@50": 0.0351,
+              "lift@50": 22.3,
+              "precision@100": 0.94,
+              "recall@100": 0.0674,
+              "lift@100": 21.39,
+              "precision@500": 0.874,
+              "recall@500": 0.3133,
+              "lift@500": 19.88
+            }
+          },
+          "struct_graph": {
+            "full": {
+              "n": 31738,
+              "n_pos": 1395,
+              "prevalence": 0.044,
+              "auc": 0.9881,
+              "ap": 0.8744,
+              "precision@50": 0.98,
+              "recall@50": 0.0351,
+              "lift@50": 22.3,
+              "precision@100": 0.97,
+              "recall@100": 0.0695,
+              "lift@100": 22.07,
+              "precision@500": 0.936,
+              "recall@500": 0.3355,
+              "lift@500": 21.3
+            },
+            "label_time_aware": {
+              "n": 31738,
+              "n_pos": 1395,
+              "prevalence": 0.044,
+              "auc": 0.9881,
+              "ap": 0.8744,
+              "precision@50": 0.98,
+              "recall@50": 0.0351,
+              "lift@50": 22.3,
+              "precision@100": 0.97,
+              "recall@100": 0.0695,
+              "lift@100": 22.07,
+              "precision@500": 0.936,
+              "recall@500": 0.3355,
+              "lift@500": 21.3
+            }
+          },
+          "struct_graph_sem": {
+            "full": {
+              "n": 31738,
+              "n_pos": 1395,
+              "prevalence": 0.044,
+              "auc": 0.9895,
+              "ap": 0.8754,
+              "precision@50": 0.98,
+              "recall@50": 0.0351,
+              "lift@50": 22.3,
+              "precision@100": 0.98,
+              "recall@100": 0.0703,
+              "lift@100": 22.3,
+              "precision@500": 0.924,
+              "recall@500": 0.3312,
+              "lift@500": 21.02
+            },
+            "label_time_aware": {
+              "n": 31738,
+              "n_pos": 1395,
+              "prevalence": 0.044,
+              "auc": 0.9895,
+              "ap": 0.8754,
+              "precision@50": 0.98,
+              "recall@50": 0.0351,
+              "lift@50": 22.3,
+              "precision@100": 0.98,
+              "recall@100": 0.0703,
+              "lift@100": 22.3,
+              "precision@500": 0.924,
+              "recall@500": 0.3312,
+              "lift@500": 21.02
+            }
+          },
+          "lr_fusion": {
+            "full": {
+              "n": 31738,
+              "n_pos": 1395,
+              "prevalence": 0.044,
+              "auc": 0.9732,
+              "ap": 0.9257,
+              "precision@50": 1.0,
+              "recall@50": 0.0358,
+              "lift@50": 22.75,
+              "precision@100": 1.0,
+              "recall@100": 0.0717,
+              "lift@100": 22.75,
+              "precision@500": 0.99,
+              "recall@500": 0.3548,
+              "lift@500": 22.52
+            },
+            "label_time_aware": {
+              "n": 31738,
+              "n_pos": 1395,
+              "prevalence": 0.044,
+              "auc": 0.9732,
+              "ap": 0.9257,
+              "precision@50": 1.0,
+              "recall@50": 0.0358,
+              "lift@50": 22.75,
+              "precision@100": 1.0,
+              "recall@100": 0.0717,
+              "lift@100": 22.75,
+              "precision@500": 0.99,
+              "recall@500": 0.3548,
+              "lift@500": 22.52
+            }
+          }
+        }
+      }
+    },
+    "retrained_2022_2023_no_publictrail": {
+      "name": "label_time_aware_2022_to_2023_no_publictrail",
+      "n_train": 49689,
+      "n_test": 80517,
+      "pos_train": 2518,
+      "pos_test": 3525,
+      "base_rate_test": 0.0438,
+      "models": {
+        "struct": {
+          "auc": 0.9802,
+          "ap": 0.7452,
+          "p50": 0.98,
+          "p100": 0.94,
+          "p500": 0.898
+        },
+        "struct_graph": {
+          "auc": 0.9872,
+          "ap": 0.7906,
+          "p50": 0.96,
+          "p100": 0.95,
+          "p500": 0.912
+        },
+        "struct_graph_sem": {
+          "auc": 0.9879,
+          "ap": 0.8058,
+          "p50": 1.0,
+          "p100": 0.97,
+          "p500": 0.936
+        },
+        "lr_fusion": {
+          "auc": 0.9673,
+          "ap": 0.8182,
+          "p50": 0.94,
+          "p100": 0.97,
+          "p500": 0.964
+        }
+      },
+      "boot": {
+        "struct_graph_vs_struct": {
+          "delta_ap": {
+            "point": 0.0454,
+            "ci95": [
+              0.0395,
+              0.0513
+            ],
+            "p_one_sided": 0.0,
+            "p_two_sided": 0.0
+          },
+          "delta_auc": {
+            "point": 0.007,
+            "ci95": [
+              0.0062,
+              0.0077
+            ],
+            "p_one_sided": 0.0,
+            "p_two_sided": 0.0
+          }
+        },
+        "struct_graph_vs_lr_fusion": {
+          "delta_ap": {
+            "point": -0.0276,
+            "ci95": [
+              -0.0413,
+              -0.0145
+            ],
+            "p_one_sided": null,
+            "p_two_sided": 0.0
+          },
+          "delta_auc": {
+            "point": 0.02,
+            "ci95": [
+              0.0164,
+              0.0239
+            ],
+            "p_one_sided": null,
+            "p_two_sided": 0.0
+          }
+        }
+      }
+    }
+  }
+}

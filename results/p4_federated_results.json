@@ -1,107 +1,337 @@
 {
+  "feature_config": {
+    "n_columns": 11,
+    "columns": [
+      "n_bidders",
+      "mean_part",
+      "max_part",
+      "mean_winrate",
+      "max_pair",
+      "mean_pair",
+      "buyer_procs",
+      "g_norm_mean",
+      "g_dim_max_mean",
+      "g_cos_mean",
+      "sem_anchor"
+    ],
+    "n_zero_variance_columns": 0,
+    "zero_variance_columns": []
+  },
   "centralized": {
-    "auc": 0.9943,
-    "ap": 0.8413
+    "auc": 0.981,
+    "ap": 0.9002
   },
   "A_shard_count": {
     "random_K2": {
-      "auc": 0.9945,
-      "ap": 0.8424
+      "auc": 0.9805,
+      "ap": 0.899,
+      "coverage": {
+        "n_shards_passed": 2,
+        "n_shards_used": 2,
+        "n_shards_skipped_single_class": 0,
+        "rows_used": 31693,
+        "rows_skipped": 0,
+        "pos_used": 1766,
+        "rows_total": 31693,
+        "pos_total": 1766
+      }
     },
     "random_K5": {
-      "auc": 0.9946,
-      "ap": 0.8419
+      "auc": 0.9808,
+      "ap": 0.8909,
+      "coverage": {
+        "n_shards_passed": 5,
+        "n_shards_used": 5,
+        "n_shards_skipped_single_class": 0,
+        "rows_used": 31693,
+        "rows_skipped": 0,
+        "pos_used": 1766,
+        "rows_total": 31693,
+        "pos_total": 1766
+      }
     },
     "random_K9": {
-      "auc": 0.9946,
-      "ap": 0.8395
+      "auc": 0.9795,
+      "ap": 0.8921,
+      "coverage": {
+        "n_shards_passed": 9,
+        "n_shards_used": 9,
+        "n_shards_skipped_single_class": 0,
+        "rows_used": 31693,
+        "rows_skipped": 0,
+        "pos_used": 1766,
+        "rows_total": 31693,
+        "pos_total": 1766
+      }
     },
     "bybuyer_K9": {
-      "auc": 0.9943,
-      "ap": 0.8428
+      "auc": 0.9828,
+      "ap": 0.9017,
+      "coverage": {
+        "n_shards_passed": 9,
+        "n_shards_used": 8,
+        "n_shards_skipped_single_class": 1,
+        "rows_used": 31565,
+        "rows_skipped": 128,
+        "pos_used": 1766,
+        "rows_total": 31693,
+        "pos_total": 1766
+      },
+      "shard_sizes": [
+        209,
+        178,
+        163,
+        157,
+        139,
+        128,
+        127,
+        125,
+        30467
+      ],
+      "rest_share": 0.9613,
+      "rest_pos_share": 0.9609,
+      "rows_without_buyer": 14175
     },
     "random_K20": {
-      "auc": 0.9944,
-      "ap": 0.8339
+      "auc": 0.9792,
+      "ap": 0.8929,
+      "coverage": {
+        "n_shards_passed": 20,
+        "n_shards_used": 20,
+        "n_shards_skipped_single_class": 0,
+        "rows_used": 31693,
+        "rows_skipped": 0,
+        "pos_used": 1766,
+        "rows_total": 31693,
+        "pos_total": 1766
+      }
     },
     "random_K50": {
-      "auc": 0.9941,
-      "ap": 0.8288
+      "auc": 0.9793,
+      "ap": 0.8936,
+      "coverage": {
+        "n_shards_passed": 50,
+        "n_shards_used": 50,
+        "n_shards_skipped_single_class": 0,
+        "rows_used": 31693,
+        "rows_skipped": 0,
+        "pos_used": 1766,
+        "rows_total": 31693,
+        "pos_total": 1766
+      }
     },
     "random_K100": {
-      "auc": 0.9939,
-      "ap": 0.8252
+      "auc": 0.9822,
+      "ap": 0.8923,
+      "coverage": {
+        "n_shards_passed": 100,
+        "n_shards_used": 100,
+        "n_shards_skipped_single_class": 0,
+        "rows_used": 31693,
+        "rows_skipped": 0,
+        "pos_used": 1766,
+        "rows_total": 31693,
+        "pos_total": 1766
+      }
     }
   },
   "B_noniid": {
     "dirichlet_a0.1": {
-      "auc": 0.9942,
-      "ap": 0.8401,
+      "auc": 0.9905,
+      "ap": 0.9037,
+      "coverage": {
+        "n_shards_passed": 6,
+        "n_shards_used": 3,
+        "n_shards_skipped_single_class": 3,
+        "rows_used": 11230,
+        "rows_skipped": 20461,
+        "pos_used": 1710,
+        "rows_total": 31693,
+        "pos_total": 1766
+      },
       "n_shards": 6,
-      "min_shard": 55
+      "n_shards_nominal": 9,
+      "min_shard": 55,
+      "filter_rule": "shards with <=10 rows are dropped before fitting"
     },
     "dirichlet_a0.5": {
-      "auc": 0.9945,
-      "ap": 0.8392,
+      "auc": 0.9884,
+      "ap": 0.8976,
+      "coverage": {
+        "n_shards_passed": 9,
+        "n_shards_used": 9,
+        "n_shards_skipped_single_class": 0,
+        "rows_used": 31693,
+        "rows_skipped": 0,
+        "pos_used": 1766,
+        "rows_total": 31693,
+        "pos_total": 1766
+      },
       "n_shards": 9,
-      "min_shard": 161
+      "n_shards_nominal": 9,
+      "min_shard": 161,
+      "filter_rule": "shards with <=10 rows are dropped before fitting"
     },
     "dirichlet_a1.0": {
-      "auc": 0.9945,
-      "ap": 0.838,
+      "auc": 0.9817,
+      "ap": 0.893,
+      "coverage": {
+        "n_shards_passed": 9,
+        "n_shards_used": 9,
+        "n_shards_skipped_single_class": 0,
+        "rows_used": 31693,
+        "rows_skipped": 0,
+        "pos_used": 1766,
+        "rows_total": 31693,
+        "pos_total": 1766
+      },
       "n_shards": 9,
-      "min_shard": 332
+      "n_shards_nominal": 9,
+      "min_shard": 332,
+      "filter_rule": "shards with <=10 rows are dropped before fitting"
     },
     "bybuyer_K9": {
-      "auc": 0.9943,
-      "ap": 0.8428,
+      "auc": 0.9828,
+      "ap": 0.9017,
+      "coverage": {
+        "n_shards_passed": 9,
+        "n_shards_used": 8,
+        "n_shards_skipped_single_class": 1,
+        "rows_used": 31565,
+        "rows_skipped": 128,
+        "pos_used": 1766,
+        "rows_total": 31693,
+        "pos_total": 1766
+      },
       "n_shards": 9,
       "min_shard": 125
     }
   },
   "D_per_agency": {
     "auc_ap": {
-      "auc": 0.989,
-      "ap": 0.6866
+      "auc": 0.9898,
+      "ap": 0.86
     },
+    "n_agency_shards": 942,
+    "n_rest": 1,
     "n_shards": 943,
     "n_shards_both_classes": 292,
-    "covered": 31693,
+    "n_shards_used": 293,
+    "rows_used": 24119,
+    "rows_skipped": 7574,
+    "pos_used": 1761,
+    "pos_total": 1766,
+    "rows_without_buyer": 14175,
     "split": 31693,
     "min_shard": 5
   },
+  "E_sensitivity": {
+    "identified_buyer": {
+      "n_train_rows": 17518,
+      "n_train_pos": 1273,
+      "rows_without_buyer": 14175,
+      "distinct_buyers": 2299,
+      "centralized": {
+        "auc": 0.9765,
+        "ap": 0.8821
+      },
+      "bybuyer_top8_rest": {
+        "auc": 0.9808,
+        "ap": 0.8852,
+        "coverage": {
+          "n_shards_passed": 9,
+          "n_shards_used": 8,
+          "n_shards_skipped_single_class": 1,
+          "rows_used": 17390,
+          "rows_skipped": 128,
+          "pos_used": 1273,
+          "rows_total": 17518,
+          "pos_total": 1273
+        },
+        "shard_sizes": [
+          209,
+          178,
+          163,
+          157,
+          139,
+          128,
+          127,
+          125,
+          16292
+        ],
+        "rest_share": 0.93,
+        "rest_pos_share": 0.9458
+      },
+      "balanced_agency_groups_K9": {
+        "auc": 0.9759,
+        "ap": 0.8877,
+        "coverage": {
+          "n_shards_passed": 9,
+          "n_shards_used": 9,
+          "n_shards_skipped_single_class": 0,
+          "rows_used": 17518,
+          "rows_skipped": 0,
+          "pos_used": 1273,
+          "rows_total": 17518,
+          "pos_total": 1273
+        },
+        "shard_sizes": [
+          1947,
+          1947,
+          1947,
+          1947,
+          1946,
+          1946,
+          1946,
+          1946,
+          1946
+        ],
+        "n_agencies_per_shard": [
+          1947,
+          1947,
+          1947,
+          1947,
+          1946,
+          1946,
+          1946,
+          1946,
+          1946
+        ]
+      }
+    }
+  },
   "C_multiround": {
     "T1_E1": {
-      "auc": 0.9919,
-      "ap": 0.7913
+      "auc": 0.9943,
+      "ap": 0.8811
     },
     "T1_E5": {
-      "auc": 0.9921,
-      "ap": 0.7921
+      "auc": 0.994,
+      "ap": 0.8846
     },
     "T5_E1": {
-      "auc": 0.9924,
-      "ap": 0.8031
+      "auc": 0.994,
+      "ap": 0.8846
     },
     "T5_E5": {
-      "auc": 0.9927,
-      "ap": 0.8065
+      "auc": 0.9931,
+      "ap": 0.8906
     },
     "T20_E1": {
-      "auc": 0.9928,
-      "ap": 0.8108
+      "auc": 0.9935,
+      "ap": 0.8901
     },
     "T20_E5": {
-      "auc": 0.9934,
-      "ap": 0.818
+      "auc": 0.9911,
+      "ap": 0.8969
     },
     "T50_E1": {
-      "auc": 0.9931,
-      "ap": 0.8146
+      "auc": 0.993,
+      "ap": 0.8935
     },
     "T50_E5": {
-      "auc": 0.9937,
-      "ap": 0.8227
+      "auc": 0.9863,
+      "ap": 0.9022
     }
   }
 }

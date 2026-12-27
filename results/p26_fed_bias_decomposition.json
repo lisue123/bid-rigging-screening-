@@ -1,0 +1,154 @@
+{
+  "protocol": {
+    "n_train": 31693,
+    "n_test": 13583,
+    "features": 11
+  },
+  "by_buyer_K9": {
+    "partition": "by_buyer_K9",
+    "n_shards": 9,
+    "n_used": 8,
+    "rows_used": 31565,
+    "rows_skipped": 128,
+    "skipped_share": 0.004038746726406462,
+    "n_pos_used": 1766,
+    "n_pos_full": 1766,
+    "metrics": {
+      "full": {
+        "auc": 0.9809717453410189,
+        "ap": 0.9001513613591094
+      },
+      "selected_pool": {
+        "auc": 0.9811124979877837,
+        "ap": 0.9003554869978289
+      },
+      "fedavg": {
+        "auc": 0.9828399292574465,
+        "ap": 0.9016598333655743
+      }
+    },
+    "coef_norms": {
+      "avg_vs_selected": 0.3469067614843267,
+      "selected_vs_full": 0.07592181036325606,
+      "avg_vs_full": 0.29219345167723165,
+      "obs_gap_vs_pred": 0.11569831243382715,
+      "obs_gap_vs_quad": 0.12111566152401834,
+      "coef_full": 9.719233305246352,
+      "coef_selected": 9.78550313004491,
+      "coef_avg": 9.448673092837568,
+      "relative_avg_vs_full": 0.03006342604405929,
+      "relative_support_vs_full": 0.007811501995972683
+    },
+    "support_projection": {
+      "cos_support_total": -0.6582076375399526,
+      "projection_coefficient": -0.1710247616779463,
+      "parallel_share_sq": 0.02924946910699833,
+      "orthogonal_residual_norm": 0.05715670545704746
+    },
+    "support_share_ratio_raw": 0.06751373786203123,
+    "curvature_share_ratio_raw": 1.4095632612179236,
+    "scalar_h": {
+      "mean": 1649.2744320527086,
+      "min": 3.9605666286335772,
+      "max": 1708.0274253063355,
+      "std": 309.5035851736186
+    },
+    "cos_obs_vs_scalar_pred": 0.9435623719559731,
+    "cos_obs_vs_quad_pred": 0.9397137842572748,
+    "local_h": [
+      33.2774,
+      48.5833,
+      8.9449,
+      3.9606,
+      15.0479,
+      4.4115,
+      4.3307,
+      1708.0274
+    ],
+    "local_sizes": [
+      209,
+      178,
+      163,
+      157,
+      139,
+      127,
+      125,
+      30467
+    ]
+  },
+  "balanced_agency_K9": {
+    "partition": "balanced_agency_K9_identified",
+    "n_shards": 9,
+    "n_used": 9,
+    "rows_used": 17518,
+    "rows_skipped": 0,
+    "skipped_share": 0.0,
+    "n_pos_used": 1273,
+    "n_pos_full": 1273,
+    "metrics": {
+      "full": {
+        "auc": 0.976544049702356,
+        "ap": 0.8820592819040959
+      },
+      "selected_pool": {
+        "auc": 0.976544049702356,
+        "ap": 0.8820592819040959
+      },
+      "fedavg": {
+        "auc": 0.9759334838521184,
+        "ap": 0.8877124520898506
+      }
+    },
+    "coef_norms": {
+      "avg_vs_selected": 6.614134816269791,
+      "selected_vs_full": 1.911905168679642e-06,
+      "avg_vs_full": 6.61413331912682,
+      "obs_gap_vs_pred": 6.591623413426371,
+      "obs_gap_vs_quad": 6.319808895501211,
+      "coef_full": 9.535004968196114,
+      "coef_selected": 9.535006537793024,
+      "coef_avg": 3.2516954723825933,
+      "relative_avg_vs_full": 0.6936685760718716,
+      "relative_support_vs_full": 2.0051433376875806e-07
+    },
+    "support_projection": {
+      "cos_support_total": -0.7830633490216231,
+      "projection_coefficient": -2.2635510839622448e-07,
+      "parallel_share_sq": 5.123663509706653e-14,
+      "orthogonal_residual_norm": 1.1890940322808735e-06
+    },
+    "support_share_ratio_raw": 8.35577631468784e-14,
+    "curvature_share_ratio_raw": 1.0000004527103004,
+    "scalar_h": {
+      "mean": 126.54021925282532,
+      "min": 88.15189324657793,
+      "max": 171.65865559751413,
+      "std": 23.975762157640588
+    },
+    "cos_obs_vs_scalar_pred": 0.28420351308935005,
+    "cos_obs_vs_quad_pred": 0.7867247351852628,
+    "local_h": [
+      171.6587,
+      119.5055,
+      88.1519,
+      105.9384,
+      145.0529,
+      131.4544,
+      129.1924,
+      103.932,
+      143.9866
+    ],
+    "local_sizes": [
+      1947,
+      1947,
+      1947,
+      1947,
+      1946,
+      1946,
+      1946,
+      1946,
+      1946
+    ]
+  },
+  "runtime_sec": 13.3
+}

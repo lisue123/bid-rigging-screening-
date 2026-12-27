@@ -27,7 +27,6 @@ from sklearn.preprocessing import StandardScaler, normalize
 
 CLUSTER_KEYWORDS = ["CARIBEAN", "HOSPIFARMA", "FLEX PHARMA", "ACONFAR", "PUBLICTRAIL"]
 OC_RE = re.compile(r"\b(\d{2,5}-\d{1,4}[- ](?:AG|SE|L[PEQ]?|LP|LE|L1|L122|L123)[A-Za-z]?\d{1,4})\b")
-RUT_MAP = {"77.500.124-0": "PUBLICTRAIL"}
 
 
 def open_csv(path):

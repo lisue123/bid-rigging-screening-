@@ -1,0 +1,521 @@
+{
+  "chile": {
+    "n": 45276,
+    "n_pos": 2328,
+    "prevalence": 0.0514,
+    "category": {
+      "clusters": [
+        {
+          "cluster": 4,
+          "n": 1372,
+          "n_pos": 895,
+          "prevalence": 0.6523,
+          "pos_share": 0.3845,
+          "top_terms": [
+            "medicamentos",
+            "de medicamentos",
+            "medicamentos para",
+            "farmacia",
+            "compra",
+            "compra de",
+            "faltantes",
+            "medicamentos faltantes"
+          ]
+        },
+        {
+          "cluster": 0,
+          "n": 213,
+          "n_pos": 29,
+          "prevalence": 0.1362,
+          "pos_share": 0.0125,
+          "top_terms": [
+            "hospital del",
+            "del salvador",
+            "salvador",
+            "utm",
+            "000 utm",
+            "conformidad al",
+            "al artículo",
+            "ley nº19"
+          ]
+        },
+        {
+          "cluster": 3,
+          "n": 411,
+          "n_pos": 48,
+          "prevalence": 0.1168,
+          "pos_share": 0.0206,
+          "top_terms": [
+            "regirán los",
+            "tipo por",
+            "farmacéuticos cosméticos",
+            "dispositivos alimentos",
+            "cosméticos",
+            "cosméticos vacunas",
+            "técnicas tipo",
+            "al ejercicio"
+          ]
+        },
+        {
+          "cluster": 6,
+          "n": 245,
+          "n_pos": 21,
+          "prevalence": 0.0857,
+          "pos_share": 0.009,
+          "top_terms": [
+            "abastecimiento en",
+            "en calidad",
+            "talca con",
+            "el abastecimiento",
+            "asegurar el",
+            "de asegurar",
+            "de talca",
+            "calidad oportunidad"
+          ]
+        },
+        {
+          "cluster": 2,
+          "n": 5595,
+          "n_pos": 420,
+          "prevalence": 0.0751,
+          "pos_share": 0.1804,
+          "top_terms": [
+            "insumos",
+            "suministro",
+            "suministro de",
+            "convenio",
+            "de insumos",
+            "de suministro",
+            "hospital",
+            "convenio de"
+          ]
+        },
+        {
+          "cluster": 7,
+          "n": 6455,
+          "n_pos": 275,
+          "prevalence": 0.0426,
+          "pos_share": 0.1181,
+          "top_terms": [
+            "las",
+            "bases",
+            "licitación",
+            "técnicas",
+            "en",
+            "presentes",
+            "las presentes",
+            "que"
+          ]
+        },
+        {
+          "cluster": 1,
+          "n": 20353,
+          "n_pos": 507,
+          "prevalence": 0.0249,
+          "pos_share": 0.2178,
+          "top_terms": [
+            "adquisición",
+            "adquisición de",
+            "adquisicion",
+            "materiales",
+            "adquisicion de",
+            "mejoramiento",
+            "construcción",
+            "comuna"
+          ]
+        },
+        {
+          "cluster": 5,
+          "n": 10632,
+          "n_pos": 133,
+          "prevalence": 0.0125,
+          "pos_share": 0.0571,
+          "top_terms": [
+            "servicio",
+            "servicio de",
+            "del servicio",
+            "contratación",
+            "el servicio",
+            "aseo",
+            "producción",
+            "servicios de"
+          ]
+        }
+      ],
+      "min_prevalence": 0.0125,
+      "max_prevalence": 0.6523,
+      "max_over_overall": 12.69,
+      "top_cluster_pos_share": 0.3845,
+      "top2_pos_share": 0.397
+    },
+    "activity_deciles": [
+      {
+        "decile": 1,
+        "n_firms": 3521,
+        "min_participation": 1.0,
+        "max_participation": 1.0,
+        "n_flagged": 0,
+        "flagged_firm_share": 0.0,
+        "flagged_rate": 0.0,
+        "mean_participation": 1.0
+      },
+      {
+        "decile": 2,
+        "n_firms": 3520,
+        "min_participation": 1.0,
+        "max_participation": 1.0,
+        "n_flagged": 0,
+        "flagged_firm_share": 0.0,
+        "flagged_rate": 0.0,
+        "mean_participation": 1.0
+      },
+      {
+        "decile": 3,
+        "n_firms": 3521,
+        "min_participation": 1.0,
+        "max_participation": 1.0,
+        "n_flagged": 0,
+        "flagged_firm_share": 0.0,
+        "flagged_rate": 0.0,
+        "mean_participation": 1.0
+      },
+      {
+        "decile": 4,
+        "n_firms": 3520,
+        "min_participation": 1.0,
+        "max_participation": 1.0,
+        "n_flagged": 0,
+        "flagged_firm_share": 0.0,
+        "flagged_rate": 0.0,
+        "mean_participation": 1.0
+      },
+      {
+        "decile": 5,
+        "n_firms": 3520,
+        "min_participation": 1.0,
+        "max_participation": 2.0,
+        "n_flagged": 0,
+        "flagged_firm_share": 0.0,
+        "flagged_rate": 0.0,
+        "mean_participation": 1.48
+      },
+      {
+        "decile": 6,
+        "n_firms": 3521,
+        "min_participation": 2.0,
+        "max_participation": 2.0,
+        "n_flagged": 0,
+        "flagged_firm_share": 0.0,
+        "flagged_rate": 0.0,
+        "mean_participation": 2.0
+      },
+      {
+        "decile": 7,
+        "n_firms": 3520,
+        "min_participation": 2.0,
+        "max_participation": 4.0,
+        "n_flagged": 0,
+        "flagged_firm_share": 0.0,
+        "flagged_rate": 0.0,
+        "mean_participation": 2.92
+      },
+      {
+        "decile": 8,
+        "n_firms": 3521,
+        "min_participation": 4.0,
+        "max_participation": 6.0,
+        "n_flagged": 0,
+        "flagged_firm_share": 0.0,
+        "flagged_rate": 0.0,
+        "mean_participation": 4.67
+      },
+      {
+        "decile": 9,
+        "n_firms": 3520,
+        "min_participation": 6.0,
+        "max_participation": 13.0,
+        "n_flagged": 1,
+        "flagged_firm_share": 0.0003,
+        "flagged_rate": 0.0002840909090909091,
+        "mean_participation": 8.79
+      },
+      {
+        "decile": 10,
+        "n_firms": 3520,
+        "min_participation": 13.0,
+        "max_participation": 2373.0,
+        "n_flagged": 5,
+        "flagged_firm_share": 0.0014,
+        "flagged_rate": 0.0014204545454545455,
+        "mean_participation": 63.06
+      }
+    ],
+    "top_vs_bottom_flagged_share_ratio": null,
+    "top_decile_n": 5,
+    "top_decile_n_firms": 3520,
+    "bottom_decile_n": 0,
+    "bottom_decile_n_firms": 3521,
+    "flagged_firms_total": 6,
+    "top2_decile_share_of_flagged": 1.0
+  },
+  "peru": {
+    "n": 25141,
+    "n_pos": 271,
+    "prevalence": 0.0108,
+    "category": {
+      "clusters": [
+        {
+          "cluster": 2,
+          "n": 7849,
+          "n_pos": 165,
+          "prevalence": 0.021,
+          "pos_share": 0.6089,
+          "top_terms": [
+            "adquisicion",
+            "adquisicion de",
+            "as",
+            "as sm",
+            "sm",
+            "sm 2016",
+            "adquisición",
+            "para"
+          ]
+        },
+        {
+          "cluster": 3,
+          "n": 1381,
+          "n_pos": 25,
+          "prevalence": 0.0181,
+          "pos_share": 0.0923,
+          "top_terms": [
+            "sie",
+            "sie sie",
+            "sie 2016",
+            "combustible",
+            "de combustible",
+            "diesel",
+            "b5",
+            "diesel b5"
+          ]
+        },
+        {
+          "cluster": 1,
+          "n": 1030,
+          "n_pos": 15,
+          "prevalence": 0.0146,
+          "pos_share": 0.0554,
+          "top_terms": [
+            "clasico",
+            "amc",
+            "amc clasico",
+            "clasico 2016",
+            "2015",
+            "cep",
+            "essalud",
+            "clasico 2015"
+          ]
+        },
+        {
+          "cluster": 4,
+          "n": 5791,
+          "n_pos": 66,
+          "prevalence": 0.0114,
+          "pos_share": 0.2435,
+          "top_terms": [
+            "servicio de",
+            "servicio",
+            "cp sm",
+            "cp",
+            "contratacion del",
+            "mantenimiento",
+            "contratacion",
+            "de mantenimiento"
+          ]
+        },
+        {
+          "cluster": 0,
+          "n": 6780,
+          "n_pos": 0,
+          "prevalence": 0.0,
+          "pos_share": 0.0,
+          "top_terms": [
+            "distrito",
+            "distrito de",
+            "mejoramiento",
+            "obra",
+            "del",
+            "la",
+            "en",
+            "provincia"
+          ]
+        },
+        {
+          "cluster": 5,
+          "n": 986,
+          "n_pos": 0,
+          "prevalence": 0.0,
+          "pos_share": 0.0,
+          "top_terms": [
+            "sie",
+            "cemento",
+            "portland",
+            "cemento portland",
+            "de cemento",
+            "tipo",
+            "portland tipo",
+            "sie sie"
+          ]
+        },
+        {
+          "cluster": 6,
+          "n": 722,
+          "n_pos": 0,
+          "prevalence": 0.0,
+          "pos_share": 0.0,
+          "top_terms": [
+            "rutinario",
+            "mantenimiento rutinario",
+            "mantenimiento",
+            "tramo",
+            "camino",
+            "ivp",
+            "camino vecinal",
+            "vecinal"
+          ]
+        },
+        {
+          "cluster": 7,
+          "n": 602,
+          "n_pos": 0,
+          "prevalence": 0.0,
+          "pos_share": 0.0,
+          "top_terms": [
+            "leche",
+            "de leche",
+            "vaso",
+            "vaso de",
+            "programa",
+            "el programa",
+            "programa vaso",
+            "para el"
+          ]
+        }
+      ],
+      "min_prevalence": 0.0,
+      "max_prevalence": 0.021,
+      "max_over_overall": 1.95,
+      "top_cluster_pos_share": 0.6089,
+      "top2_pos_share": 0.7012
+    },
+    "activity_deciles": [
+      {
+        "decile": 1,
+        "n_firms": 3692,
+        "min_participation": 1.0,
+        "max_participation": 1.0,
+        "n_flagged": 2,
+        "flagged_firm_share": 0.0005,
+        "flagged_rate": 0.0005417118093174431,
+        "mean_participation": 1.0
+      },
+      {
+        "decile": 2,
+        "n_firms": 3691,
+        "min_participation": 1.0,
+        "max_participation": 1.0,
+        "n_flagged": 1,
+        "flagged_firm_share": 0.0003,
+        "flagged_rate": 0.000270929287455974,
+        "mean_participation": 1.0
+      },
+      {
+        "decile": 3,
+        "n_firms": 3691,
+        "min_participation": 1.0,
+        "max_participation": 1.0,
+        "n_flagged": 0,
+        "flagged_firm_share": 0.0,
+        "flagged_rate": 0.0,
+        "mean_participation": 1.0
+      },
+      {
+        "decile": 4,
+        "n_firms": 3691,
+        "min_participation": 1.0,
+        "max_participation": 1.0,
+        "n_flagged": 1,
+        "flagged_firm_share": 0.0003,
+        "flagged_rate": 0.000270929287455974,
+        "mean_participation": 1.0
+      },
+      {
+        "decile": 5,
+        "n_firms": 3691,
+        "min_participation": 1.0,
+        "max_participation": 2.0,
+        "n_flagged": 0,
+        "flagged_firm_share": 0.0,
+        "flagged_rate": 0.0,
+        "mean_participation": 1.29
+      },
+      {
+        "decile": 6,
+        "n_firms": 3691,
+        "min_participation": 2.0,
+        "max_participation": 2.0,
+        "n_flagged": 1,
+        "flagged_firm_share": 0.0003,
+        "flagged_rate": 0.000270929287455974,
+        "mean_participation": 2.0
+      },
+      {
+        "decile": 7,
+        "n_firms": 3691,
+        "min_participation": 2.0,
+        "max_participation": 3.0,
+        "n_flagged": 0,
+        "flagged_firm_share": 0.0,
+        "flagged_rate": 0.0,
+        "mean_participation": 2.75
+      },
+      {
+        "decile": 8,
+        "n_firms": 3691,
+        "min_participation": 3.0,
+        "max_participation": 6.0,
+        "n_flagged": 3,
+        "flagged_firm_share": 0.0008,
+        "flagged_rate": 0.000812787862367922,
+        "mean_participation": 4.33
+      },
+      {
+        "decile": 9,
+        "n_firms": 3691,
+        "min_participation": 6.0,
+        "max_participation": 11.0,
+        "n_flagged": 2,
+        "flagged_firm_share": 0.0005,
+        "flagged_rate": 0.000541858574911948,
+        "mean_participation": 7.95
+      },
+      {
+        "decile": 10,
+        "n_firms": 3691,
+        "min_participation": 11.0,
+        "max_participation": 2022.0,
+        "n_flagged": 12,
+        "flagged_firm_share": 0.0033,
+        "flagged_rate": 0.003251151449471688,
+        "mean_participation": 31.37
+      }
+    ],
+    "top_vs_bottom_flagged_share_ratio": 6.0,
+    "top_decile_n": 12,
+    "top_decile_n_firms": 3691,
+    "bottom_decile_n": 2,
+    "bottom_decile_n_firms": 3692,
+    "flagged_firms_total": 22,
+    "top2_decile_share_of_flagged": 0.6364
+  },
+  "runtime_sec": 10.1
+}

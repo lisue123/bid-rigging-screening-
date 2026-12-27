@@ -59,9 +59,9 @@ def fig_a(base, out):
         ("LOCO\nHOSPIFARMA", loco["HOSPIFARMA"]["ap_full"], C_STRUCT),
     ]
 
-    fig, axes = plt.subplots(1, 3, figsize=(14.2, 3.8))
+    fig, axes = plt.subplots(1, 3, figsize=(15.0, 4.0))
     for ax, vals, title, lo, hi in (
-        (axes[0], aucs, "(a) ROC-AUC", 0.95, 1.0),
+        (axes[0], aucs, "(a) ROC-AUC", min(aucs) - 0.03, 1.005),
         (axes[1], aps, "(b) PR-AUC (AP)", 0.6, 1.0),
         (axes[2], [x[1] for x in loco_items], "(c) AP under leave-one-cluster-out", 0.0, 1.0),
     ):
@@ -70,7 +70,7 @@ def fig_a(base, out):
         bars = ax.bar(range(len(vals)), vals, color=cols, width=0.62)
         ax.set_ylim(lo, hi)
         ax.set_xticks(range(len(labs)))
-        ax.set_xticklabels(labs, fontsize=8 if ax is axes[2] else 9)
+        ax.set_xticklabels(labs, fontsize=8, rotation=0 if ax is axes[2] else 20, ha="center" if ax is axes[2] else "right")
         ax.set_title(title, fontsize=12)
         ax.grid(axis="y", alpha=0.3)
         for b, v in zip(bars, vals):
@@ -97,7 +97,7 @@ def fig_b(base, out):
         (axes[0], aucs, cen_auc, "Centralized AUC", "(a) AUC vs number of shards K"),
         (axes[1], aps, cen_ap, "Centralized AP", "(b) AP vs number of shards K"),
     ):
-        ax.plot(ks, vals, "o-", color=C_FED, label="Random IID shards (single-round FedAvg)")
+        ax.plot(ks, vals, "o-", color=C_FED, label="Random IID shards (one-shot local-fit average)")
         ax.scatter([9], [bb["auc"] if title.startswith("(a)") else bb["ap"]],
                    marker="s", s=70, color=C_COMB, zorder=5, label="By-buyer shards K=9 (non-IID)")
         ax.axhline(ref, ls="--", color=GRAY, label=f"{reflabel} = {ref:.4f}")
@@ -127,9 +127,13 @@ def fig_c(base, out):
     cen_ap = p4["centralized"]["ap"]
 
     fig, axes = plt.subplots(1, 2, figsize=(10, 3.8))
+    auc_lo = min(min(aucs_e1), min(aucs_e5), cen_auc) - 0.003
+    auc_hi = max(max(aucs_e1), max(aucs_e5), cen_auc) + 0.002
+    ap_lo = min(min(aps_e1), min(aps_e5), cen_ap) - 0.01
+    ap_hi = max(max(aps_e1), max(aps_e5), cen_ap) + 0.01
     for ax, v1, v5, ref, rl, title, ylim in (
-        (axes[0], aucs_e1, aucs_e5, cen_auc, "Centralized", "(a) AUC vs communication rounds T", (0.988, 0.996)),
-        (axes[1], aps_e1, aps_e5, cen_ap, "Centralized", "(b) AP vs communication rounds T", (0.75, 0.92)),
+        (axes[0], aucs_e1, aucs_e5, cen_auc, "Centralized", "(a) AUC vs communication rounds T", (auc_lo, auc_hi)),
+        (axes[1], aps_e1, aps_e5, cen_ap, "Centralized", "(b) AP vs communication rounds T", (ap_lo, ap_hi)),
     ):
         ax.plot(ts, v1, "o-", color=C_FED, label="Local epochs E=1")
         ax.plot(ts, v5, "s--", color=C_SEM, label="Local epochs E=5")

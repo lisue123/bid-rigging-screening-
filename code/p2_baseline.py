@@ -78,11 +78,14 @@ def main():
         win_rates = [(win_hist[nm] / part_hist[nm]) if part_hist[nm] else 0.0
                      for nm in names]
         max_pair = 0
+        pair_vals = []
         for i in range(len(names)):
             for j in range(i + 1, len(names)):
                 c = pair_hist[tuple(sorted((names[i], names[j])))]
+                pair_vals.append(c)
                 if c > max_pair:
                     max_pair = c
+        mean_pair = float(np.mean(pair_vals)) if pair_vals else 0.0
         n_cluster = sum(1 for nm in names if is_cluster(nm))
         rows.append(dict(
             n_bidders=float(n),
@@ -90,6 +93,7 @@ def main():
             max_part=float(np.max(parts)) if parts else 0.0,
             mean_winrate=float(np.mean(win_rates)) if win_rates else 0.0,
             max_pair=float(max_pair),
+            mean_pair=mean_pair,
             n_cluster=float(n_cluster),
             cluster_share=n_cluster / max(n, 1),
             buyer_procs=float(buyer_hist.get(p["buyer_id"], 0)),
@@ -115,7 +119,7 @@ def main():
           f"train_pos={int(y[:split].sum())} test_pos={int(y[split:].sum())}")
 
     num_all = ["n_bidders", "mean_part", "max_part", "mean_winrate",
-               "max_pair", "n_cluster", "cluster_share", "buyer_procs"]
+               "max_pair", "mean_pair", "n_cluster", "cluster_share", "buyer_procs"]
     num_B = [k for k in num_all if k not in ("n_cluster", "cluster_share")]
     X_all = np.array([[r[k] for k in num_all] for r in rows], dtype=float)
     scaler = StandardScaler()
@@ -167,7 +171,8 @@ def main():
             auc=f"{np.mean(aucs):.3f}±{np.std(aucs):.3f}",
             ap=f"{np.mean(aps):.3f}±{np.std(aps):.3f}",
             f1=f"{np.mean(f1s):.3f}±{np.std(f1s):.3f}",
-            auc_mean=float(np.mean(aucs)))
+            auc_mean=float(np.mean(aucs)), auc_std=float(np.std(aucs)),
+            ap_mean=float(np.mean(aps)), ap_std=float(np.std(aps)))
         print(tag, model_kind, results[tag][model_kind])
 
     # B: 泛化模式
@@ -179,18 +184,34 @@ def main():
     # A: 参照上界(含身份特征)
     evaluate("setting_A_reference", X_A_tr, X_A_te, "gbdt")
 
-    # precision@k: B 泛化 lr
-    clf = LogisticRegression(C=1.0, max_iter=2000, random_state=args.seeds[0],
-                             solver="liblinear")
-    clf.fit(X_B_full_tr, ytr)
-    proba = clf.predict_proba(X_B_full_te)[:, 1]
-    order = np.argsort(-proba)
+    # precision@k: B 泛化 lr, 五个种子分别拟合再取均值±标准差, 并报种子集成(概率平均)
+    topk_seeds = []
+    proba_acc = None
+    for seed in args.seeds:
+        clf = LogisticRegression(C=1.0, max_iter=2000, random_state=seed,
+                                 solver="liblinear")
+        clf.fit(X_B_full_tr, ytr)
+        proba = clf.predict_proba(X_B_full_te)[:, 1]
+        proba_acc = proba if proba_acc is None else proba_acc + proba
+        order = np.argsort(-proba)
+        topk_seeds.append({k: float(yte[order[:k]].mean()) for k in (50, 100, 500)})
+    proba_ens = proba_acc / len(args.seeds)
+    order = np.argsort(-proba_ens)
     topk = {f"p@{k}": round(float(yte[order[:k]].mean()), 4) for k in (50, 100, 500)}
+    topk_std = {f"p@{k}": round(float(np.std([d[k] for d in topk_seeds])), 4)
+                for k in (50, 100, 500)}
     results["precision_at_k_B"] = topk
+    results["precision_at_k_B_seed_std"] = topk_std
+    results["precision_at_k_B_seed_mean"] = {
+        f"p@{k}": round(float(np.mean([d[k] for d in topk_seeds])), 4) for k in (50, 100, 500)}
+    results["precision_at_k_B_ensemble_vs_seedmean_note"] = (
+        "precision_at_k_B: 5-seed probability ensemble; seed_mean/seed_std: per-seed fits")
+    results["feature_names_B"] = num_B
     results["base_rate_test"] = round(float(yte.mean()), 4)
     (out / "p2_baseline_results.json").write_text(
         json.dumps(results, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("p@k:", topk, "base_rate:", results["base_rate_test"])
+    print("p@k seed-mean:", results["precision_at_k_B_seed_mean"],
+          "std:", topk_std, "ens:", topk, "base_rate:", results["base_rate_test"])
     return 0
 
 

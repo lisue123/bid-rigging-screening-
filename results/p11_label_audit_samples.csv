@@ -1,0 +1,301 @@
+ocid,bid_id,tenderer_name,match_type,flag,report,verdict,evidence,exact,partial,overlap_frac
+ocds-70d2nz-4457-3-R125,ocds-70d2nz-4457-3-R125#15,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1627-48-LE24,ocds-70d2nz-1627-48-LE24#11,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058097-81-LE21,ocds-70d2nz-1058097-81-LE21#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma Ltda,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-5061-26-L125,ocds-70d2nz-5061-26-L125#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-2080-240-LE25,ocds-70d2nz-2080-240-LE25#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-4309-186-LE23,ocds-70d2nz-4309-186-LE23#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-5091-1-LE23,ocds-70d2nz-5091-1-LE23#1,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-608-83-LP25,ocds-70d2nz-608-83-LP25#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1350296-26-LP25,ocds-70d2nz-1350296-26-LP25#9,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-3092-17-LE25,ocds-70d2nz-3092-17-LE25#7,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058129-2-LQ22,ocds-70d2nz-1058129-2-LQ22#7,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma Ltda,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1446-2-LE23,ocds-70d2nz-1446-2-LE23#0,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-2744-13-L125,ocds-70d2nz-2744-13-L125#10,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1417913-97-LE25,ocds-70d2nz-1417913-97-LE25#9,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-4309-253-LE23,ocds-70d2nz-4309-253-LE23#1,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-2157-172-LE22,ocds-70d2nz-2157-172-LE22#2,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058130-5-LE25,ocds-70d2nz-1058130-5-LE25#0,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058045-4-LQ23,ocds-70d2nz-1058045-4-LQ23#17,LABORATORIO HOSPIFARMA CHILE LIMITADA | HOSPIFARMA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-3737-2-LE25,ocds-70d2nz-3737-2-LE25#7,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058132-20-LP22,ocds-70d2nz-1058132-20-LP22#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma Ltda,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-2153-33-LE25,ocds-70d2nz-2153-33-LE25#20,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1514-49-L125,ocds-70d2nz-1514-49-L125#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1076710-12-LP25,ocds-70d2nz-1076710-12-LP25#0,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1380-71-LP24,ocds-70d2nz-1380-71-LP24#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-4309-110-LE23,ocds-70d2nz-4309-110-LE23#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma Ltda,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-2703-23-L125,ocds-70d2nz-2703-23-L125#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-2381-88-LQ24,ocds-70d2nz-2381-88-LQ24#10,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058132-41-LR23,ocds-70d2nz-1058132-41-LR23#7,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058062-6-LE24,ocds-70d2nz-1058062-6-LE24#9,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1057996-1-L125,ocds-70d2nz-1057996-1-L125#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-635-76-LE25,ocds-70d2nz-635-76-LE25#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1057049-52-LQ23,ocds-70d2nz-1057049-52-LQ23#1,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058014-4-LE25,ocds-70d2nz-1058014-4-LE25#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1057418-4-LE25,ocds-70d2nz-1057418-4-LE25#9,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-4594-31-R125,ocds-70d2nz-4594-31-R125#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1069417-24-LE25,ocds-70d2nz-1069417-24-LE25#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-690263-12-LE25,ocds-70d2nz-690263-12-LE25#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1076710-6-LE25,ocds-70d2nz-1076710-6-LE25#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058095-56-LE25,ocds-70d2nz-1058095-56-LE25#8,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-621-700-LR25,ocds-70d2nz-621-700-LR25#0,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-5051-1-LE24,ocds-70d2nz-5051-1-LE24#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-4172-25-LE25,ocds-70d2nz-4172-25-LE25#9,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-3710-55-L125,ocds-70d2nz-3710-55-L125#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-2133-94-LQ23,ocds-70d2nz-2133-94-LQ23#0,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-3030-31-R125,ocds-70d2nz-3030-31-R125#2,LABORATORIO FLEX PHARMA CHILE LIMITADA | Flex Pharma,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1950-8-LE25,ocds-70d2nz-1950-8-LE25#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-3692-8-LE25,ocds-70d2nz-3692-8-LE25#10,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-669-12-LE23,ocds-70d2nz-669-12-LE23#0,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-621-1078-LR24,ocds-70d2nz-621-1078-LR24#2,LABORATORIO HOSPIFARMA CHILE LIMITADA | HOSPIFARMA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058014-12-LE25,ocds-70d2nz-1058014-12-LE25#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058088-7-LP24,ocds-70d2nz-1058088-7-LP24#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058012-33-LR23,ocds-70d2nz-1058012-33-LR23#6,LABORATORIO HOSPIFARMA CHILE LIMITADA | HOSPIFARMA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1462-28-LE24,ocds-70d2nz-1462-28-LE24#10,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1057434-55-LQ22,ocds-70d2nz-1057434-55-LQ22#0,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058078-19-LE23,ocds-70d2nz-1058078-19-LE23#2,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-5051-117-LE23,ocds-70d2nz-5051-117-LE23#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-4594-31-LE25,ocds-70d2nz-4594-31-LE25#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-2688-31-L125,ocds-70d2nz-2688-31-L125#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1624-18-L125,ocds-70d2nz-1624-18-L125#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-514862-165-R225,ocds-70d2nz-514862-165-R225#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-4309-195-R125,ocds-70d2nz-4309-195-R125#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-4115-1-LE25,ocds-70d2nz-4115-1-LE25#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058132-37-R125,ocds-70d2nz-1058132-37-R125#1,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058128-21-R124,ocds-70d2nz-1058128-21-R124#1,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058026-1-LE25,ocds-70d2nz-1058026-1-LE25#9,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-4587-19-LE25,ocds-70d2nz-4587-19-LE25#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1057536-203-L124,ocds-70d2nz-1057536-203-L124#1,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-4457-11-LE25,ocds-70d2nz-4457-11-LE25#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1028897-28-LR23,ocds-70d2nz-1028897-28-LR23#0,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-3944-13-LE25,ocds-70d2nz-3944-13-LE25#2,LABORATORIO FLEX PHARMA CHILE LIMITADA | Flex Pharma,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-4090-22-L125,ocds-70d2nz-4090-22-L125#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-3251-34-LQ23,ocds-70d2nz-3251-34-LQ23#13,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1260057-27-LE23,ocds-70d2nz-1260057-27-LE23#0,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058091-8-LP23,ocds-70d2nz-1058091-8-LP23#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma Ltda,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-2996-40-LE25,ocds-70d2nz-2996-40-LE25#7,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-956-265-LR23,ocds-70d2nz-956-265-LR23#0,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-3977-12-L125,ocds-70d2nz-3977-12-L125#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-3152-9-L125,ocds-70d2nz-3152-9-L125#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058125-1-L125,ocds-70d2nz-1058125-1-L125#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1057422-15-LE22,ocds-70d2nz-1057422-15-LE22#2,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-3710-38-L125,ocds-70d2nz-3710-38-L125#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058101-1-LR22,ocds-70d2nz-1058101-1-LR22#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma Ltda,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1559-24-LE25,ocds-70d2nz-1559-24-LE25#0,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-3019-11-LE25,ocds-70d2nz-3019-11-LE25#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1968-7-LE25,ocds-70d2nz-1968-7-LE25#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1057384-13-LQ23,ocds-70d2nz-1057384-13-LQ23#1,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-2703-244-L125,ocds-70d2nz-2703-244-L125#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1230865-4-LP25,ocds-70d2nz-1230865-4-LP25#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-2410-79-L125,ocds-70d2nz-2410-79-L125#1,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1952-53-LP24,ocds-70d2nz-1952-53-LP24#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-4594-97-LR24,ocds-70d2nz-4594-97-LR24#8,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1540-8-LE25,ocds-70d2nz-1540-8-LE25#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1213002-24-LE25,ocds-70d2nz-1213002-24-LE25#8,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-2202-46-LE23,ocds-70d2nz-2202-46-LE23#0,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1952-86-LE22,ocds-70d2nz-1952-86-LE22#1,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma Ltda,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-3191-98-R125,ocds-70d2nz-3191-98-R125#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-2703-88-L125,ocds-70d2nz-2703-88-L125#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-1058097-17-LQ24,ocds-70d2nz-1058097-17-LQ24#10,LABORATORIO HOSPIFARMA CHILE LIMITADA | HOSPIFARMA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-2311-24-L125,ocds-70d2nz-2311-24-L125#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-2710-328-LE24,ocds-70d2nz-2710-328-LE24#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,,,,True,True,1.0
+ocds-70d2nz-898-207-LE23,ocds-70d2nz-898-207-LE23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1523-112-LP23,ocds-70d2nz-1523-112-LP23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-948355-37-LE23,ocds-70d2nz-948355-37-LE23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-2788-280-LQ24,ocds-70d2nz-2788-280-LQ24#1,HARRY MICHAEL PRADO SALINAS| OBRAS VIALES| E.I.R.L. | Codivial,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-606-28-LE23,ocds-70d2nz-606-28-LE23#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-2770-188-LR24,ocds-70d2nz-2770-188-LR24#1,HARRY MICHAEL PRADO SALINAS| OBRAS VIALES| E.I.R.L. | Codivial,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-2277-62-LR24,ocds-70d2nz-2277-62-LR24#3,Ready 2 Go| SpA | R2G,name_contains,needs_review,,,,True,False,0.0
+ocds-70d2nz-1506-21-O124,ocds-70d2nz-1506-21-O124#4,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-975-32-O125,ocds-70d2nz-975-32-O125#5,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-3275-11-LE23,ocds-70d2nz-3275-11-LE23#3,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-4592-23-LE25,ocds-70d2nz-4592-23-LE25#4,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1506-39-O124,ocds-70d2nz-1506-39-O124#7,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-633-39-LR24,ocds-70d2nz-633-39-LR24#9,Ready 2 Go| SpA | R2G,name_contains,needs_review,,,,True,False,0.0
+ocds-70d2nz-1057544-343-LE23,ocds-70d2nz-1057544-343-LE23#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-2667-31-LE25,ocds-70d2nz-2667-31-LE25#1,GENESIS JANETH LAYA GONZALEZ| ELABORACION DE PRODUCTOS ALIMENTICIOS| E | Casino J y G,name_contains,needs_review,,,,True,True,0.25
+ocds-70d2nz-2709-63-LQ25,ocds-70d2nz-2709-63-LQ25#1,CONSTRUCTORA BL SPA | BL SPA,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1851-21-LE24,ocds-70d2nz-1851-21-LE24#6,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-2436-234-L124,ocds-70d2nz-2436-234-L124#5,GENESIS JANETH LAYA GONZALEZ| ELABORACION DE PRODUCTOS ALIMENTICIOS| E | Casino J y G,name_contains,needs_review,,,,True,True,0.25
+ocds-70d2nz-938614-43-LP25,ocds-70d2nz-938614-43-LP25#8,Ready 2 Go| SpA | R2G,name_contains,needs_review,,,,True,False,0.0
+ocds-70d2nz-2200-72-LE24,ocds-70d2nz-2200-72-LE24#2,GENESIS JANETH LAYA GONZALEZ| ELABORACION DE PRODUCTOS ALIMENTICIOS| E | Casino J y G,name_contains,needs_review,,,,True,True,0.25
+ocds-70d2nz-1058132-41-LR23,ocds-70d2nz-1058132-41-LR23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1523-120-LP23,ocds-70d2nz-1523-120-LP23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1057544-350-LE23,ocds-70d2nz-1057544-350-LE23#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1057544-320-LE23,ocds-70d2nz-1057544-320-LE23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-711-15-LE23,ocds-70d2nz-711-15-LE23#2,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1950-105-LQ23,ocds-70d2nz-1950-105-LQ23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1057540-106-LE23,ocds-70d2nz-1057540-106-LE23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-2684-1-LQ25,ocds-70d2nz-2684-1-LQ25#3,HARRY MICHAEL PRADO SALINAS| OBRAS VIALES| E.I.R.L. | Codivial,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-761391-37-LE25,ocds-70d2nz-761391-37-LE25#15,SOC MUEBLES SANTA ANA LIMITADA | M.S.A,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1057509-378-LQ23,ocds-70d2nz-1057509-378-LQ23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-846-14-LE25,ocds-70d2nz-846-14-LE25#2,GENESIS JANETH LAYA GONZALEZ| ELABORACION DE PRODUCTOS ALIMENTICIOS| E | Casino J y G,name_contains,needs_review,,,,True,True,0.25
+ocds-70d2nz-577289-4-LE23,ocds-70d2nz-577289-4-LE23#1,SOCIEDAD DE SERVICIOS INFORMATICOS EN RED| LAZOS| S.A. | Lazos S.A.,name_contains,needs_review,,,,True,False,0.0
+ocds-70d2nz-4037-112-LE25,ocds-70d2nz-4037-112-LE25#9,SOC MUEBLES SANTA ANA LIMITADA | M.S.A,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1126922-65-LQ23,ocds-70d2nz-1126922-65-LQ23#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1271359-355-R125,ocds-70d2nz-1271359-355-R125#1,GENESIS JANETH LAYA GONZALEZ| ELABORACION DE PRODUCTOS ALIMENTICIOS| E | Casino J y G,name_contains,needs_review,,,,True,True,0.25
+ocds-70d2nz-3802-3-LE25,ocds-70d2nz-3802-3-LE25#2,GENESIS JANETH LAYA GONZALEZ| ELABORACION DE PRODUCTOS ALIMENTICIOS| E | Casino J y G,name_contains,needs_review,,,,True,True,0.25
+ocds-70d2nz-2766-30-L125,ocds-70d2nz-2766-30-L125#3,Ready 2 Go| SpA | R2G,name_contains,needs_review,,,,True,False,0.0
+ocds-70d2nz-1505-3-O125,ocds-70d2nz-1505-3-O125#9,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1171142-104-LQ23,ocds-70d2nz-1171142-104-LQ23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1210489-9-LE23,ocds-70d2nz-1210489-9-LE23#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1988-3-LE23,ocds-70d2nz-1988-3-LE23#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-3140-19-LE23,ocds-70d2nz-3140-19-LE23#2,EIRL | 108358122,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1340-76-LP25,ocds-70d2nz-1340-76-LP25#0,HA SPA | HA SpA.,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-3709-55-LQ23,ocds-70d2nz-3709-55-LQ23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-4172-13-LE25,ocds-70d2nz-4172-13-LE25#0,MAULE PRESTACIONES INTEGRALES   OFTALMOLÓGICAS| MÉ | PRESTACIONES MEDICAS INTEGRALES,name_contains,needs_review,,,,True,True,0.2
+ocds-70d2nz-1084156-48-LE23,ocds-70d2nz-1084156-48-LE23#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-4284-50-L125,ocds-70d2nz-4284-50-L125#2,SOC MUEBLES SANTA ANA LIMITADA | M.S.A,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-2279-126-LE25,ocds-70d2nz-2279-126-LE25#4,PATRICIO ANTONIO GARCÍA ARÉVALO| EMPRESA DE SERVICIOS DE INGENIERÍA Y CONSTRUCCIÓN| E.I.R.L. | pgarciaingenieria,name_contains,needs_review,,,,False,True,0.167
+ocds-70d2nz-3948-81-LE23,ocds-70d2nz-3948-81-LE23#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-2705-171-LE24,ocds-70d2nz-2705-171-LE24#0,INMOBILIARIA E INVERSIONES INVES SPA | INVES SPA,name_contains,needs_review,,,,False,True,0.333
+ocds-70d2nz-3935-121-LE25,ocds-70d2nz-3935-121-LE25#7,SOC MUEBLES SANTA ANA LIMITADA | M.S.A,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-5413-72-R125,ocds-70d2nz-5413-72-R125#14,SOC MUEBLES SANTA ANA LIMITADA | M.S.A,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1111089-24-LE25,ocds-70d2nz-1111089-24-LE25#1,Logistica Integral Limitada | L. I. Ltda.,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1506-79-LE25,ocds-70d2nz-1506-79-LE25#7,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-633-82-LR23,ocds-70d2nz-633-82-LR23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1514-77-LE25,ocds-70d2nz-1514-77-LE25#14,SOC MUEBLES SANTA ANA LIMITADA | M.S.A,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1057544-298-LE23,ocds-70d2nz-1057544-298-LE23#2,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1271797-5-LE25,ocds-70d2nz-1271797-5-LE25#2,I - O ASESORÍAS EN GESTIÓN EMPRESARIAL LIMITADA | io,name_contains,needs_review,,,,False,True,1.0
+ocds-70d2nz-2436-234-R125,ocds-70d2nz-2436-234-R125#5,GENESIS JANETH LAYA GONZALEZ| ELABORACION DE PRODUCTOS ALIMENTICIOS| E | Casino J y G,name_contains,needs_review,,,,True,True,0.25
+ocds-70d2nz-1164956-8-O125,ocds-70d2nz-1164956-8-O125#1,HARRY MICHAEL PRADO SALINAS| OBRAS VIALES| E.I.R.L. | Codivial,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1057536-110-LQ23,ocds-70d2nz-1057536-110-LQ23#2,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1947-63-LE25,ocds-70d2nz-1947-63-LE25#30,CAPACITACIONES|KARINA CARDENAS EYZAGUIRRE| E.I.R.L. | KaiZen Capacitaciones,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-898-202-LP23,ocds-70d2nz-898-202-LP23#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1078177-14-LE25,ocds-70d2nz-1078177-14-LE25#12,SOC MUEBLES SANTA ANA LIMITADA | M.S.A,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1057509-300-LE23,ocds-70d2nz-1057509-300-LE23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1058024-26-LQ23,ocds-70d2nz-1058024-26-LQ23#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1171142-144-LQ23,ocds-70d2nz-1171142-144-LQ23#3,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-2239-4-LR25,ocds-70d2nz-2239-4-LR25#218,SOC MUEBLES SANTA ANA LIMITADA | M.S.A,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-29-73-LE23,ocds-70d2nz-29-73-LE23#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-744835-15-L125,ocds-70d2nz-744835-15-L125#1,GENESIS JANETH LAYA GONZALEZ| ELABORACION DE PRODUCTOS ALIMENTICIOS| E | Casino J y G,name_contains,needs_review,,,,True,True,0.25
+ocds-70d2nz-1003473-92-L123,ocds-70d2nz-1003473-92-L123#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1171142-105-LQ23,ocds-70d2nz-1171142-105-LQ23#2,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-434-30-LE25,ocds-70d2nz-434-30-LE25#0,GENESIS JANETH LAYA GONZALEZ| ELABORACION DE PRODUCTOS ALIMENTICIOS| E | Casino J y G,name_contains,needs_review,,,,True,True,0.25
+ocds-70d2nz-867990-198-LE24,ocds-70d2nz-867990-198-LE24#0,SERVICIOS DE INGENIERIA Y CONSULTORIA TECNICA ICTRA SPA | ICTRA SPA,name_contains,needs_review,,,,False,True,0.333
+ocds-70d2nz-3843-7-LE25,ocds-70d2nz-3843-7-LE25#0,GENESIS JANETH LAYA GONZALEZ| ELABORACION DE PRODUCTOS ALIMENTICIOS| E | Casino J y G,name_contains,needs_review,,,,True,True,0.25
+ocds-70d2nz-5520-49-LP23,ocds-70d2nz-5520-49-LP23#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-425-114-LE24,ocds-70d2nz-425-114-LE24#2,NTT DATA CHILE S.A | NTT DATA CHILE| S.A.,name_contains,needs_review,,,,True,False,0.0
+ocds-70d2nz-975-101-O124,ocds-70d2nz-975-101-O124#6,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-2981-158-LE23,ocds-70d2nz-2981-158-LE23#2,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-759916-1-LE24,ocds-70d2nz-759916-1-LE24#3,SERVICIOS DE BORDADOS| COMERCIALIZADORA DE PRODUCTOS PUBLICITARIOS Y P | SPA,name_contains,needs_review,,,,True,True,0.25
+ocds-70d2nz-1605-53-LE25,ocds-70d2nz-1605-53-LE25#2,Xpertis| SpA | Xpertis,name_contains,needs_review,,,,True,False,0.0
+ocds-70d2nz-1058134-108-LQ23,ocds-70d2nz-1058134-108-LQ23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1153624-33-LQ23,ocds-70d2nz-1153624-33-LQ23#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-5139-7-LE23,ocds-70d2nz-5139-7-LE23#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-633-15-LE23,ocds-70d2nz-633-15-LE23#0,SOCIEDAD DE SERVICIOS INFORMATICOS EN RED| LAZOS| S.A. | Lazos S.A.,name_contains,needs_review,,,,True,False,0.0
+ocds-70d2nz-2467-271-LQ23,ocds-70d2nz-2467-271-LQ23#3,COMERCIAL COPELEC S|A. | COMERCIAL COPELEC S.A.,name_contains,needs_review,,,,True,False,0.0
+ocds-70d2nz-975-28-O125,ocds-70d2nz-975-28-O125#11,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-2409-770-L123,ocds-70d2nz-2409-770-L123#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-4590-8-LE25,ocds-70d2nz-4590-8-LE25#2,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-2766-25-LE25,ocds-70d2nz-2766-25-LE25#5,Ready 2 Go| SpA | R2G,name_contains,needs_review,,,,True,False,0.0
+ocds-70d2nz-1051425-65-R125,ocds-70d2nz-1051425-65-R125#5,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-2320-18-LE25,ocds-70d2nz-2320-18-LE25#11,SOC MUEBLES SANTA ANA LIMITADA | M.S.A,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1658-687-LQ23,ocds-70d2nz-1658-687-LQ23#0,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-709603-10-LE25,ocds-70d2nz-709603-10-LE25#18,Xpertis| SpA | Xpertis,name_contains,needs_review,,,,True,False,0.0
+ocds-70d2nz-592-1-R125,ocds-70d2nz-592-1-R125#7,NTT DATA CHILE S.A | NTT DATA CHILE| S.A.,name_contains,needs_review,,,,True,False,0.0
+ocds-70d2nz-1057489-469-LR23,ocds-70d2nz-1057489-469-LR23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1593-36-LE23,ocds-70d2nz-1593-36-LE23#1,,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-5586-109-LE25,ocds-70d2nz-5586-109-LE25#6,SOC MUEBLES SANTA ANA LIMITADA | M.S.A,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-1506-55-O124,ocds-70d2nz-1506-55-O124#2,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,,,,False,False,0.0
+ocds-70d2nz-2974-84-LE25,ocds-70d2nz-2974-84-LE25#3,PATRICIO ANTONIO GARCÍA ARÉVALO| EMPRESA DE SERVICIOS DE INGENIERÍA Y CONSTRUCCIÓN| E.I.R.L. | pgarciaingenieria,name_contains,needs_review,,,,False,True,0.167
+,ocds-70d2nz-1075963-188-LE24#0,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2311-45-L125#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1237328-59-LE25#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1058134-84-LQ22#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma Ltda,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-608-68-LP25#8,LABORATORIO HOSPIFARMA CHILE LIMITADA | HOSPIFARMA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_commercial_exact,HOSPIFARMA,,,
+,ocds-70d2nz-1058095-6-R125#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-3696-7-L125#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1058012-10-LP23#1,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1057996-1-L125#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1058125-1-L125#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2085-16-LP25#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2202-7-L125#11,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-4690-27-LE25#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-621-896-LR24#1,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1950-39-LE23#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-608-262-LP25#10,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-3690-4-LE25#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2098-47-LQ25#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-3937-14-LE23#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma Ltda,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-899-31-LE22#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma Ltda,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2445-23-LE25#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1057055-74-LQ23#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1382-28-LE25#12,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-3710-113-L125#8,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2744-13-L125#10,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2445-130-L125#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1380-262-LQ24#1,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2080-244-LE25#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2703-93-L125#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1058131-7-LE23#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1058097-6-LE23#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma Ltda,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-3019-27-LE25#10,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1058134-26-LE25#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2790-78-L125#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2766-112-L125#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1058029-2-LE25#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-4075-16-L125#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-557639-41-R125#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1112555-1-LE25#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-3019-5-LE25#7,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1058095-49-LE25#9,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-621-1063-LR24#1,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2669-135-L125#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2792-1-L125#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-799512-6-LP24#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1655-11-LE25#7,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1058095-15-LE25#10,LABORATORIO HOSPIFARMA CHILE LIMITADA | HOSPIFARMA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_commercial_exact,HOSPIFARMA,,,
+,ocds-70d2nz-1058045-19-LQ22#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma Ltda,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2126-68-LQ25#8,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2669-229-L124#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1058095-51-R125#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2202-41-L125#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1058132-10-LP24#6,LABORATORIO HOSPIFARMA CHILE LIMITADA | HOSPIFARMA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_commercial_exact,HOSPIFARMA,,,
+,ocds-70d2nz-3980-8-LE25#18,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2825-36-L125#7,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1417913-81-L125#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2914-2-LE25#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2780-254-L124#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1979-203-LQ22#1,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma Ltda,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2381-2-LE25#13,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1058095-1-LE25#4,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1480068-17-L125#1,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-5326-6-LE25#8,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2311-3-L125#6,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1422045-1-LE25#3,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-4090-30-LE25#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-3019-26-LE25#10,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2395-33-L125#5,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-621-586-LR25#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2098-67-LE25#8,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2703-337-L125#7,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1058085-312-LE24#0,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-2153-1-LE25#1,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1058012-11-LQ24#2,FARMACEUTICA CARIBEAN LTDA | Caribean Pharma SpA,name_exact_split,matched,2023_1362_CENABAST_colusion.pdf,confirmed_legal_exact,FARMACEUTICA CARIBEAN LTDA,,,
+,ocds-70d2nz-1057544-279-LE23#3,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,2025_INFORME_PUBLICTRAIL.pdf,confirmed_commercial_exact,PUBLICTRAIL INVESTMENT LTDA,,,
+,ocds-70d2nz-2423-52-LR23#1,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,2025_INFORME_PUBLICTRAIL.pdf,confirmed_commercial_exact,PUBLICTRAIL INVESTMENT LTDA,,,
+,ocds-70d2nz-2102-43-LE23#1,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,2025_INFORME_PUBLICTRAIL.pdf,confirmed_commercial_exact,PUBLICTRAIL INVESTMENT LTDA,,,
+,ocds-70d2nz-906-26-L122#2,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,2025_INFORME_PUBLICTRAIL.pdf,confirmed_commercial_exact,PUBLICTRAIL INVESTMENT LTDA,,,
+,ocds-70d2nz-1057547-55-LE23#0,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,2025_INFORME_PUBLICTRAIL.pdf,confirmed_commercial_exact,PUBLICTRAIL INVESTMENT LTDA,,,
+,ocds-70d2nz-2373-1-LR22#3,PUBLICTRAIL INVESTMENT LIMITADA | PUBLICTRAIL INVESTMENT LTDA,name_exact_split,matched,2025_INFORME_PUBLICTRAIL.pdf,confirmed_commercial_exact,PUBLICTRAIL INVESTMENT LTDA,,,
+,ocds-70d2nz-1851-21-LE24#6,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-2410-131-LQ23#6,,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-1514-77-LE25#14,SOC MUEBLES SANTA ANA LIMITADA | M.S.A,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,partial_token_found,MUEBLES,,,
+,ocds-70d2nz-1057536-110-LQ23#2,,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-1298355-1-R125#1,GENESIS JANETH LAYA GONZALEZ| ELABORACION DE PRODUCTOS ALIMENTICIOS| E | Casino J y G,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-3968-43-L125#20,SOC MUEBLES SANTA ANA LIMITADA | M.S.A,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,partial_token_found,MUEBLES,,,
+,ocds-70d2nz-745712-18-LE23#1,,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-5520-49-LP23#0,,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-3109-14-L123#1,,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-2410-157-LP23#5,,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-5251-123-L124#1,GENESIS JANETH LAYA GONZALEZ| ELABORACION DE PRODUCTOS ALIMENTICIOS| E | Casino J y G,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-2770-188-LR24#1,HARRY MICHAEL PRADO SALINAS| OBRAS VIALES| E.I.R.L. | Codivial,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-1085111-53-LE24#1,CLAUDIO ANTONIO CONTRERAS OLIVARES | IC,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-1506-39-O124#7,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-1084156-48-LE23#0,,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-1505-4-O125#5,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-858-128-R125#9,Ready 2 Go| SpA | R2G,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-3935-121-LE25#7,SOC MUEBLES SANTA ANA LIMITADA | M.S.A,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,partial_token_found,MUEBLES,,,
+,ocds-70d2nz-3695-40-LE24#8,jose luis nuñez arredondo|confiteria|banqueteria|p | Inversiones JL Spa,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,
+,ocds-70d2nz-1506-38-O124#6,Sociedad Comercial de Transporte ICT Limitada | ICT Ltda.,name_contains,needs_review,2025_INFORME_PUBLICTRAIL.pdf,not_found,,,,

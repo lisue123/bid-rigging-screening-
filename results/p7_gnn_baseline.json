@@ -10,35 +10,47 @@
     3,
     4
   ],
+  "protocol": {
+    "graph": "training-period tenders and their co-bidder firms only",
+    "test_nodes": "isolated (self-loop only), features from shifted history",
+    "epoch_selection": "none; final epoch (200) evaluated once",
+    "firm_features": "participation, wins, win-rate, degree from training tenders only",
+    "zero_variance_columns": []
+  },
   "per_seed": [
     {
       "seed": 0,
-      "auc": 0.9746,
-      "ap": 0.8747
+      "auc": 0.9403,
+      "ap": 0.6794,
+      "epoch": 200
     },
     {
       "seed": 1,
-      "auc": 0.9767,
-      "ap": 0.8791
+      "auc": 0.9372,
+      "ap": 0.6728,
+      "epoch": 200
     },
     {
       "seed": 2,
-      "auc": 0.9797,
-      "ap": 0.8794
+      "auc": 0.9403,
+      "ap": 0.68,
+      "epoch": 200
     },
     {
       "seed": 3,
-      "auc": 0.9761,
-      "ap": 0.8757
+      "auc": 0.9399,
+      "ap": 0.6737,
+      "epoch": 200
     },
     {
       "seed": 4,
-      "auc": 0.9771,
-      "ap": 0.8779
+      "auc": 0.9401,
+      "ap": 0.6702,
+      "epoch": 200
     }
   ],
-  "auc_mean": 0.9768,
-  "auc_std": 0.0019,
-  "ap_mean": 0.8774,
-  "ap_std": 0.0021
+  "auc_mean": 0.9396,
+  "auc_std": 0.0013,
+  "ap_mean": 0.6752,
+  "ap_std": 0.0043
 }

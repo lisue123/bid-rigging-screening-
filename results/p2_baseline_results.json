@@ -2,27 +2,39 @@
   "setting_B_generalization": {
     "gbdt": {
       "auc": "0.991±0.001",
-      "ap": "0.888±0.005",
-      "f1": "0.854±0.004",
-      "auc_mean": 0.9908824535017482
+      "ap": "0.890±0.006",
+      "f1": "0.852±0.007",
+      "auc_mean": 0.9913240751799517,
+      "auc_std": 0.0007171964669942466,
+      "ap_mean": 0.8900051925488173,
+      "ap_std": 0.006456596718017067
     },
     "lr": {
       "auc": "0.993±0.000",
       "ap": "0.902±0.000",
       "f1": "0.891±0.000",
-      "auc_mean": 0.9928191552600085
+      "auc_mean": 0.9926707500421574,
+      "auc_std": 0.0,
+      "ap_mean": 0.9020827623232718,
+      "ap_std": 0.0
     },
     "gbdt_struct_only": {
-      "auc": "0.988±0.001",
-      "ap": "0.885±0.004",
-      "f1": "0.857±0.009",
-      "auc_mean": 0.9883167923920325
+      "auc": "0.989±0.001",
+      "ap": "0.891±0.004",
+      "f1": "0.853±0.007",
+      "auc_mean": 0.9890960837694159,
+      "auc_std": 0.0010056797318821877,
+      "ap_mean": 0.8907338916648857,
+      "ap_std": 0.0041773048116313825
     },
     "lr_tfidf_only": {
       "auc": "0.981±0.000",
       "ap": "0.738±0.000",
       "f1": "0.614±0.000",
-      "auc_mean": 0.9806930414351195
+      "auc_mean": 0.9806930414351195,
+      "auc_std": 0.0,
+      "ap_mean": 0.7382476731614168,
+      "ap_std": 0.0
     }
   },
   "setting_A_reference": {
@@ -30,7 +42,10 @@
       "auc": "1.000±0.000",
       "ap": "1.000±0.000",
       "f1": "1.000±0.000",
-      "auc_mean": 1.0
+      "auc_mean": 1.0,
+      "auc_std": 0.0,
+      "ap_mean": 1.0,
+      "ap_std": 0.0
     }
   },
   "split": {
@@ -42,8 +57,28 @@
   },
   "precision_at_k_B": {
     "p@50": 0.98,
-    "p@100": 0.95,
+    "p@100": 0.96,
     "p@500": 0.922
   },
+  "precision_at_k_B_seed_std": {
+    "p@50": 0.0,
+    "p@100": 0.0,
+    "p@500": 0.0
+  },
+  "precision_at_k_B_seed_mean": {
+    "p@50": 0.98,
+    "p@100": 0.96,
+    "p@500": 0.922
+  },
+  "precision_at_k_B_ensemble_vs_seedmean_note": "precision_at_k_B: 5-seed probability ensemble; seed_mean/seed_std: per-seed fits",
+  "feature_names_B": [
+    "n_bidders",
+    "mean_part",
+    "max_part",
+    "mean_winrate",
+    "max_pair",
+    "mean_pair",
+    "buyer_procs"
+  ],
   "base_rate_test": 0.0414
 }

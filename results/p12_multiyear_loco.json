@@ -1,0 +1,164 @@
+{
+  "2022": {
+    "year": 2022,
+    "n_train": 34782,
+    "n_test": 14907,
+    "pos_train": 9004,
+    "pos_test": 3314,
+    "clusters": {
+      "CARIBEAN": {
+        "n_held_test": 660,
+        "n_removed_train": 1762,
+        "auc": 0.9687,
+        "ap": 0.9144,
+        "hit_at_500": 0.0,
+        "mean_score_percentile": 0.7172,
+        "top500_positive_fraction": 0.998
+      },
+      "HOSPIFARMA": {
+        "n_held_test": 121,
+        "n_removed_train": 237,
+        "auc": 0.9739,
+        "ap": 0.9089,
+        "hit_at_500": 0.0,
+        "mean_score_percentile": 0.7579,
+        "top500_positive_fraction": 0.996
+      },
+      "FLEX PHARMA": {
+        "n_held_test": 0,
+        "n_removed_train": 0,
+        "auc": 0.9779,
+        "ap": 0.9197,
+        "hit_at_500": null,
+        "mean_score_percentile": null,
+        "top500_positive_fraction": 0.988
+      },
+      "ACONFAR": {
+        "n_held_test": 0,
+        "n_removed_train": 0,
+        "auc": 0.9779,
+        "ap": 0.9197,
+        "hit_at_500": null,
+        "mean_score_percentile": null,
+        "top500_positive_fraction": 0.988
+      },
+      "PUBLICTRAIL": {
+        "n_held_test": 2635,
+        "n_removed_train": 7265,
+        "auc": 0.4774,
+        "ap": 0.351,
+        "hit_at_500": 0.0023,
+        "mean_score_percentile": 0.3577,
+        "top500_positive_fraction": 0.854
+      }
+    }
+  },
+  "2023": {
+    "year": 2023,
+    "n_train": 56361,
+    "n_test": 24156,
+    "pos_train": 9272,
+    "pos_test": 895,
+    "clusters": {
+      "CARIBEAN": {
+        "n_held_test": 824,
+        "n_removed_train": 2567,
+        "auc": 0.6466,
+        "ap": 0.0464,
+        "hit_at_500": 0.0012,
+        "mean_score_percentile": 0.6333,
+        "top500_positive_fraction": 0.002
+      },
+      "HOSPIFARMA": {
+        "n_held_test": 119,
+        "n_removed_train": 441,
+        "auc": 0.7191,
+        "ap": 0.0578,
+        "hit_at_500": 0.0084,
+        "mean_score_percentile": 0.6755,
+        "top500_positive_fraction": 0.016
+      },
+      "FLEX PHARMA": {
+        "n_held_test": 4,
+        "n_removed_train": 8,
+        "auc": 0.729,
+        "ap": 0.0597,
+        "hit_at_500": 0.0,
+        "mean_score_percentile": 0.6067,
+        "top500_positive_fraction": 0.008
+      },
+      "ACONFAR": {
+        "n_held_test": 0,
+        "n_removed_train": 7,
+        "auc": 0.7259,
+        "ap": 0.059,
+        "hit_at_500": null,
+        "mean_score_percentile": null,
+        "top500_positive_fraction": 0.002
+      },
+      "PUBLICTRAIL": {
+        "n_held_test": 38,
+        "n_removed_train": 6725,
+        "auc": 0.9647,
+        "ap": 0.7387,
+        "hit_at_500": 0.0263,
+        "mean_score_percentile": 0.4018,
+        "top500_positive_fraction": 0.838
+      }
+    }
+  },
+  "2024": {
+    "year": 2024,
+    "n_train": 57036,
+    "n_test": 24445,
+    "pos_train": 2288,
+    "pos_test": 806,
+    "clusters": {
+      "CARIBEAN": {
+        "n_held_test": 767,
+        "n_removed_train": 2227,
+        "auc": 0.4068,
+        "ap": 0.0752,
+        "hit_at_500": 0.1173,
+        "mean_score_percentile": 0.4032,
+        "top500_positive_fraction": 0.212
+      },
+      "HOSPIFARMA": {
+        "n_held_test": 81,
+        "n_removed_train": 216,
+        "auc": 0.9881,
+        "ap": 0.8833,
+        "hit_at_500": 0.4321,
+        "mean_score_percentile": 0.9214,
+        "top500_positive_fraction": 0.928
+      },
+      "FLEX PHARMA": {
+        "n_held_test": 8,
+        "n_removed_train": 8,
+        "auc": 0.9934,
+        "ap": 0.8901,
+        "hit_at_500": 0.0,
+        "mean_score_percentile": 0.908,
+        "top500_positive_fraction": 0.918
+      },
+      "ACONFAR": {
+        "n_held_test": 2,
+        "n_removed_train": 4,
+        "auc": 0.9928,
+        "ap": 0.901,
+        "hit_at_500": 0.0,
+        "mean_score_percentile": 0.9059,
+        "top500_positive_fraction": 0.948
+      },
+      "PUBLICTRAIL": {
+        "n_held_test": 0,
+        "n_removed_train": 0,
+        "auc": 0.9929,
+        "ap": 0.8906,
+        "hit_at_500": null,
+        "mean_score_percentile": null,
+        "top500_positive_fraction": 0.932
+      }
+    }
+  }
+}
